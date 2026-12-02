@@ -1,0 +1,585 @@
+{
+  "datasetVersion": "official-admissions-facts-erasmus-bsc2-20261202-v1",
+  "reviewedOn": "2026-12-02",
+  "institutions": [
+    {
+      "key": "eur",
+      "name": "Erasmus University Rotterdam",
+      "provider": "ror",
+      "externalId": "057w15z03",
+      "countryCode": "NL",
+      "officialDomains": ["eur.nl", "rsm.nl"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "bsc2",
+      "institutionKey": "eur",
+      "name": "Double bachelor BSc² in Econometrics and Economics",
+      "level": "undergraduate",
+      "field": "Econometrics and Economics",
+      "source": {
+        "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+        "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": [
+        "eur_bsc2_kazakhstan",
+        "eur_bsc2_korea",
+        "eur_bsc2_cyprus",
+        "eur_bsc2_austria",
+        "eur_bsc2_belgium",
+        "eur_bsc2_scotland",
+        "eur_bsc2_denmark",
+        "eur_bsc2_finland",
+        "eur_bsc2_france",
+        "eur_bsc2_germany",
+        "eur_bsc2_hungary",
+        "eur_bsc2_israel",
+        "eur_bsc2_italy",
+        "eur_bsc2_latvia",
+        "eur_bsc2_norway",
+        "eur_bsc2_portugal",
+        "eur_bsc2_romania",
+        "eur_bsc2_spain",
+        "eur_bsc2_ontario",
+        "eur_bsc2_nz_literacy",
+        "eur_bsc2_motivation_questions",
+        "eur_bsc2_review_timing",
+        "eur_bsc2_fee_pair",
+        "eur_bsc2_school_statement",
+        "eur_bsc2_graduates",
+        "eur_bsc2_current_grades",
+        "eur_bsc2_predictions",
+        "eur_bsc2_cv_documents",
+        "eur_bsc2_references"
+      ],
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_eligibility"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_us"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_us_choices"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_alevel"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_alevel_choices"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_sg"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_eb"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_vwo"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_hbo"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_math"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_english"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_english_visa"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_africa_wassce"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_kenya"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_morocco"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_south_africa"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_selection"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_motivation"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_deadlines"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-econometrics-20261128-v1",
+          "key": "eur_eor_certified"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_china"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_india"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_brazil"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_chile"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_australia"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_nz"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_greece"
+        },
+        {
+          "datasetVersion": "official-admissions-facts-erasmus-rotterdam-20261123-v1",
+          "key": "eur_ibeb_ireland"
+        }
+      ]
+    },
+    {
+      "institutionKey": "eur",
+      "key": "econometrics",
+      "name": "International Bachelor Econometrics and Operations Research",
+      "level": "undergraduate",
+      "field": "Econometrics and Operations Research",
+      "source": {
+        "title": "Erasmus School of Economics · Econometrics admission 2027–2028",
+        "url": "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research/admission",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": [
+        "eur_bsc2_austria",
+        "eur_bsc2_scotland",
+        "eur_bsc2_denmark",
+        "eur_bsc2_france",
+        "eur_bsc2_germany",
+        "eur_bsc2_israel",
+        "eur_bsc2_norway",
+        "eur_bsc2_portugal",
+        "eur_bsc2_nz_literacy"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "institutionKey": "eur",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "September",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "undergraduate",
+      "deliveryMode": "unspecified",
+      "notes": "September 2027 undergraduate admission. Each national diploma rule applies to the named qualification.",
+      "requirements": [
+        {
+          "key": "eur_bsc2_kazakhstan",
+          "label": "Kazakhstan school-leaving qualification",
+          "details": "The general secondary certificate plus UNT requires separate English and mathematics tests. For the Nazarbayev Intellectual Schools Grade 12 certificate, pass at least three advanced subjects, including mathematics at A*–B, and two standard subjects at C or above. Take English in the final exams at standard or advanced level with A*–C.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_korea",
+          "label": "South Korea school-leaving qualification",
+          "details": "The Godeung Hakgyo Jolupjang must come from a general or science high school. Present O-level English Language or GCSE first-language English at grade B or higher and pass the mathematics deficiency exam.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_cyprus",
+          "label": "Cyprus school-leaving qualification",
+          "details": "For the public-school Apolytirio Lykeio, take the economics or approved natural/life/information science and technology track. The school average must exceed 16 and the Pancypriot exam average must reach 15/20. Pass English and maths tests. Private international US/UK curricula follow their own diploma routes. A four-year Lise Diplomasi is listed separately with both tests.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_austria",
+          "label": "Austria school-leaving qualification",
+          "details": "Both Austrian routes require the maths exam. The Reifeprüfungszeugnis gives an English-test exemption. The economics BHS Reife- und Diplomprüfungszeugnis route instead lists English grade 2 (gut).",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_belgium",
+          "label": "Belgium school-leaving qualification",
+          "details": "For Flemish ASO, English requires 7 (70/100) and the need for a maths exam depends on the track. The French-speaking general secondary leaving certificate requires separate English and maths exams.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_scotland",
+          "label": "Scottish Highers and Advanced Highers",
+          "details": "For the Scottish Qualification Certificate, take four Highers and two Advanced Highers in academic subjects at A or B. Pass the separate mathematics exam. English testing is waived.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_denmark",
+          "label": "Danish upper-secondary exams",
+          "details": "For STX, HHX or HTX, take English as a final exam at level A or B with grade 7 or higher. Mathematics must be at level A or B.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_finland",
+          "label": "Finland school-leaving qualification",
+          "details": "For the Finnish matriculation certificate, extended English gives an English-test exemption with grade 7 (1–10 scale) at the end of the penultimate year and grade 4 on the final diploma. The maths exam is required.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_france",
+          "label": "France school-leaving qualification",
+          "details": "Take the mathematics spécialité in both final school years of the general baccalauréat. The final-year maths expertes option is preferred. The page exempts the British/American international option or BFI from an English test. Other applicants take the test.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_germany",
+          "label": "Germany school-leaving qualification",
+          "details": "For the Allgemeine Hochschulreife, continue mathematics through the final year. Studying English through the final year with a score of at least 10 removes the need for a final English exam.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_hungary",
+          "label": "Hungary school-leaving qualification",
+          "details": "Submit an academic gimnázium leaving certificate. Take mathematics at advanced level and pass the additional maths test. Advanced-level English in the final exams gives an English-test exemption.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_israel",
+          "label": "Israel school-leaving qualification",
+          "details": "The Bagrut must include at least 21 units and three general academic subjects. Pass both the English test and the separate mathematics exam.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_italy",
+          "label": "Italy school-leaving qualification",
+          "details": "The accepted liceo tracks are scientifico, classico, linguistico and scienze umane. Take the English test. Only liceo scientifico is exempt from the additional maths exam.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_latvia",
+          "label": "Latvia school-leaving qualification",
+          "details": "For the general secondary certificate, use an accepted general, humanities/social science or mathematics/natural science/technology stream. Graduates must include state exam results averaging at least 60%. Final-examination English qualifies for exemption. Pass the maths exam.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_norway",
+          "label": "Norway school-leaving qualification",
+          "details": "The general-studies Vitnemål must confirm general higher-education eligibility. Mathematics R2 is mandatory. Final-examination English qualifies for exemption.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_portugal",
+          "label": "Portugal school-leaving qualification",
+          "details": "Present the scientific-humanistic secondary diploma in sciences and technology or socio-economic sciences. The ENES certificate must show scores of at least 120 across four national exams in four different subjects. Both English and maths tests are required.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_romania",
+          "label": "Romania school-leaving qualification",
+          "details": "Only the science or humanities baccalaureate tracks qualify. Study English through the final year with grade 8 or higher and pass the maths test.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_spain",
+          "label": "Spain school-leaving qualification",
+          "details": "The Título de Bachiller route requires an overall score of at least 6 on EvAU, PAU or EBAU. Pass the additional English and maths exams.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_ontario",
+          "label": "Ontario Secondary School Diploma and 4U mathematics",
+          "details": "Complete grades 11 and 12 under the OSSD and take six grade 12 courses at 4U, excluding M courses. Pass Calculus and Vectors and Advanced Functions at 4U and take the additional maths exam. An OSSD earned in Canada gives an English exemption. Outside Canada, pass ENG4U.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_nz_literacy",
+          "label": "New Zealand NCEA literacy and numeracy",
+          "details": "The NCEA Level 3 route also requires Level 1 literacy and numeracy.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_motivation_questions",
+          "label": "Programme motivation questions",
+          "details": "Answer three questions about your reasons for choosing the BSc² double degree in the EUR Admission Portal.",
+          "category": "application",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² admission for 2027–2028",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_review_timing",
+          "label": "Feedback on a completed application",
+          "details": "The committee expects to provide feedback within six weeks of submission.",
+          "category": "application",
+          "status": "considered",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application for September 2027",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/application",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_fee_pair",
+          "label": "Handling fee when adding the single degree",
+          "details": "The BSc² application carries a non-refundable €100 fee for a non-Dutch diploma. If also applying to International Bachelor Econometrics and Operations Research, submit both applications and request the exemption on one in the portal so the pair incurs one fee.",
+          "category": "financial",
+          "status": "conditional",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application for September 2027",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/application",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_school_statement",
+          "label": "Graduation statement for current students",
+          "details": "Ask your school to complete, sign and stamp the graduation statement. Specify the mathematics level and the diploma track when your curriculum offers a choice.",
+          "category": "document",
+          "status": "conditional",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application documents",
+            "url": "https://www.eur.nl/en/ese/education/bachelor/application/bsc2-assemble-your-application-documents",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_graduates",
+          "label": "Documents for applicants who have graduated",
+          "details": "Provide colour copies of the diploma and final transcript, including both school grades and national exam grades if reported separately. For documents outside Dutch or English, submit the original and an official sworn or notarial translation together in one PDF. VWO transcripts must use the UNL format.",
+          "category": "document",
+          "status": "conditional",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application documents",
+            "url": "https://www.eur.nl/en/ese/education/bachelor/application/bsc2-assemble-your-application-documents",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_current_grades",
+          "label": "Evidence of grades already obtained",
+          "details": "Current students submit the requested certified 2025–26 grades and available 2026–27 results. School certification requires a signature and stamp. Use the UNL format for VWO and follow the admissions page’s VWO 5 exemption. Attach translations with originals as one PDF. Screenshots and self-made files are excluded.",
+          "category": "document",
+          "status": "conditional",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application documents",
+            "url": "https://www.eur.nl/en/ese/education/bachelor/application/bsc2-assemble-your-application-documents",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_predictions",
+          "label": "Predicted grades and their role in selection",
+          "details": "Current pupils submit teacher predictions on school letterhead, or submit their achieved grades again if the school does not issue predictions. The document checklist describes predictions as indicative only and says selection decisions do not rely on them.",
+          "category": "document",
+          "status": "conditional",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application documents",
+            "url": "https://www.eur.nl/en/ese/education/bachelor/application/bsc2-assemble-your-application-documents",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_cv_documents",
+          "label": "CV and records from previous higher education",
+          "details": "List the school and type of education for each year and explain any gap-year experience. The CV has no prescribed format. Students already enrolled in another bachelor’s degree upload their progress record or transcript. Include other higher education transcripts where applicable.",
+          "category": "document",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application documents",
+            "url": "https://www.eur.nl/en/ese/education/bachelor/application/bsc2-assemble-your-application-documents",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "eur_bsc2_references",
+          "label": "Recommendation letters",
+          "details": "The double-degree admissions team excludes recommendation letters from its selection decision.",
+          "category": "document",
+          "status": "not_considered",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application documents",
+            "url": "https://www.eur.nl/en/ese/education/bachelor/application/bsc2-assemble-your-application-documents",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "eur",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "September",
+      "entryType": "transfer",
+      "applicantType": "all",
+      "level": "undergraduate",
+      "deliveryMode": "unspecified",
+      "notes": "Study switching and entry to the second year of the BSc².",
+      "requirements": [
+        {
+          "key": "eur_bsc2_transfer",
+          "label": "Study switching and second-year progression",
+          "category": "application",
+          "status": "required",
+          "source": {
+            "title": "Erasmus School of Economics · BSc² application for September 2027",
+            "url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/application",
+            "checkedOn": "2026-12-02"
+          },
+          "details": "External transfers cannot enter year two directly. Apply for first-year admission instead. Progression requires all 60 EC from the programme’s first year. Current Erasmus students switching to the double degree must apply through the regular procedure by 1 May. Summer applications are excluded."
+        }
+      ],
+      "programKey": "bsc2"
+    }
+  ]
+}

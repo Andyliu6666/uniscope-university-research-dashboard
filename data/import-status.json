@@ -2,17 +2,17 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282807,
+            "programs": 282808,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4514,
+            "admissionProfiles": 4516,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28278,
+            "admissionRequirements": 28308,
             "financialAidSnapshots": 0,
-            "qualificationRequirements": 1725
+            "qualificationRequirements": 1726
         },
         "ibCoverage": {
             "byCountry": [
@@ -169,8 +169,8 @@
                 {
                     "country": "The Netherlands",
                     "institutions": 4,
-                    "programs_with_reviewed_ib": 55,
-                    "programs_with_published_totals": 2
+                    "programs_with_reviewed_ib": 56,
+                    "programs_with_published_totals": 3
                 },
                 {
                     "country": "Trinidad and Tobago",
@@ -191,12 +191,12 @@
                     "programs_with_published_totals": 230
                 }
             ],
-            "reviewedRecords": 1725,
-            "programsWithReviewedIb": 1509,
+            "reviewedRecords": 1726,
+            "programsWithReviewedIb": 1510,
             "institutionWidePolicies": 24,
             "institutionsWithReviewedIb": 65,
-            "programsWithPublishedTotals": 965,
-            "undergraduateCatalogEntries": 197019
+            "programsWithPublishedTotals": 966,
+            "undergraduateCatalogEntries": 197020
         },
         "coreCoverage": {
             "phone": 4078,
@@ -243,12 +243,12 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6258,
-            "profiles": 1538,
+            "facts": 6288,
+            "profiles": 1539,
             "institutions": 123
         }
     },
-    "generatedAt": "2026-11-28T01:31:42Z",
+    "generatedAt": "2026-12-02T10:04:39Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
@@ -257,17 +257,17 @@
         "provider": "official_ib",
         "rejected": 0,
         "processed": 1,
-        "startedAt": "2026-11-28T01:31:41.199997+00:00",
-        "updatedAt": "2026-11-28T01:31:41.217+00:00",
+        "startedAt": "2026-12-02T10:04:37.895469+00:00",
+        "updatedAt": "2026-12-02T10:04:37.913+00:00",
         "checkpoint": {
             "rowIndex": 1,
             "sourceRows": 1,
             "schemaVersion": 1,
             "createdPrograms": 0
         },
-        "finishedAt": "2026-11-28T01:31:41.217+00:00",
-        "artifactSha256": "8c9ea608c44dcfe7f2788e4cdd822abfdd260feb9aa4804003cf35f1e30c5410",
-        "datasetVersion": "official-ib-requirements-erasmus-econometrics-20261128-v1"
+        "finishedAt": "2026-12-02T10:04:37.913+00:00",
+        "artifactSha256": "60a4bd95cee9f0b9d354005eb847a8b37dc3b172a63cb55088e89299d6b20616",
+        "datasetVersion": "official-ib-requirements-erasmus-bsc2-20261202-v1"
     },
     "schemaVersion": 2
 }
