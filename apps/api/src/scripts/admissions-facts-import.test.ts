@@ -483,6 +483,24 @@ describe('programme admissions import', () => {
     expect(savedProfile).not.toHaveProperty('programKey');
     expect(mock.transaction).toHaveBeenCalledTimes(1);
   });
+  it('keeps doctoral entry separate while reusing the graduate catalogue identity', async () => {
+    const doctorate = {
+      ...declaredProgram,
+      level: 'doctoral' as const,
+      name: 'Doctor of Philosophy in Informatics',
+    };
+    const data = admissionFactsDatasetSchema.parse({
+      ...programmeDataset,
+      programs: [doctorate],
+      profiles: [{ ...programmeDataset.profiles[0], level: 'doctoral' }],
+    });
+    const mock = mockDb(new Map(), true);
+    await importAdmissionsFacts(mock.db, data);
+    expect(mock.rows.get(programs)?.[0]).toMatchObject({ name: doctorate.name, level: 'graduate' });
+    expect(mock.rows.get(admissionProfiles)?.[0]).toMatchObject({ level: 'doctoral' });
+    const stored = { ...storedProgram, name: doctorate.name, level: 'graduate' as const };
+    expect(chooseFactProgram(doctorate, [stored])).toBe(stored);
+  });
   it('skips a completed programme artifact and never duplicates the programme', async () => {
     const mock = mockDb(
       new Map<unknown, unknown[]>([

@@ -25,6 +25,7 @@ import type {
   UniversityListResponse,
   UniversityQuery,
 } from '@urd/shared';
+import { catalogueLevelFor } from '../admission-level.js';
 import type { Database } from '../db/client.js';
 import {
   admissionCounts,
@@ -1031,7 +1032,7 @@ export const getUniversityAdmissions = async (
         const ids = sharedIdsFor(row).filter((id) => !linkedIds || linkedIds.has(id));
         const sharedPrograms = ids.map((id) => {
           const program = scopedPrograms.find((item) => item.id === id);
-          if (profile.programId || !program || program.level !== profile.level)
+          if (profile.programId || !program || program.level !== catalogueLevelFor(profile.level))
             throw new Error('Shared programme is absent or outside the admission scope.');
           return { id: program.id, name: program.name };
         });

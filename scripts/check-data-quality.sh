@@ -737,7 +737,7 @@ BEGIN
           WHEN (entry.value #>> '{}') ~ '^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$'
           THEN (entry.value #>> '{}')::uuid ELSE NULL END
           AND program.university_id = l.university_id
-          AND program.level::text = l.level::text
+          AND program.level::text = CASE WHEN l.level = 'doctoral' THEN 'graduate' ELSE l.level::text END
       )
     );
   IF invalid_shared > 0 THEN

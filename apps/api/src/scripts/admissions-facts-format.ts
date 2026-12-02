@@ -1,3 +1,4 @@
+import { catalogueLevelFor } from '../admission-level.js';
 import { z } from 'zod';
 import { admissionDeliveryModeSchema, maxProgramNameLength } from '@urd/shared';
 
@@ -18,7 +19,7 @@ const programSchema = z.strictObject({
   key: text(80),
   institutionKey: text(80),
   name: text(maxProgramNameLength),
-  level: z.enum(['undergraduate', 'graduate']),
+  level: z.enum(['undergraduate', 'graduate', 'doctoral']),
   field: text(100),
   // Explicit references keep a shared rule in one university-wide profile.
   sharedRequirementKeys: z.array(requirementKey).min(1).max(200).optional(),
@@ -142,7 +143,7 @@ export const admissionFactsDatasetSchema = z
       const identity = JSON.stringify([
         program.institutionKey,
         normalizeFactText(program.name),
-        program.level,
+        catalogueLevelFor(program.level),
       ]);
       if (programIdentities.has(identity)) fail('Duplicate normalized programme identity.');
       programIdentities.add(identity);

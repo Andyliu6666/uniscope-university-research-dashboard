@@ -1,0 +1,1166 @@
+{
+  "datasetVersion": "official-admissions-nust-computing-20261202-v1",
+  "reviewedOn": "2026-12-02",
+  "institutions": [
+    {
+      "key": "nust",
+      "name": "Namibia University of Science and Technology",
+      "provider": "ror",
+      "externalId": "03gg1ey66",
+      "countryCode": "NA",
+      "officialDomains": ["nust.na"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "07bccs",
+      "institutionKey": "nust",
+      "name": "Bachelor of Computer Science (07BCCS)",
+      "level": "undergraduate",
+      "field": "Computer science",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 12",
+        "checkedOn": "2026-12-02"
+      },
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "general_aps_minimum"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_ib_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_gce_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "single_complete_application"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "certified_school_results"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "declaration_guardian"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "undergraduate_application_fees"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "ordinary_and_late_deadlines"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "provisional_final_selection"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "foreign_english_translation"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "nqa_evaluation_scope_conflict"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "computing_mature_age_exclusion"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "mathematical_literacy_excluded"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "cs_informatics_mathematics"
+        }
+      ],
+      "sharedRequirementKeys": [
+        "nust27_windhoek",
+        "nust27_local_aps",
+        "nust27_senior_certificate",
+        "nust27_abitur"
+      ]
+    },
+    {
+      "key": "07bain",
+      "institutionKey": "nust",
+      "name": "Bachelor of Informatics (07BAIN)",
+      "level": "undergraduate",
+      "field": "Informatics",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 12",
+        "checkedOn": "2026-12-02"
+      },
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "general_aps_minimum"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_ib_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_gce_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "single_complete_application"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "certified_school_results"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "declaration_guardian"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "undergraduate_application_fees"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "ordinary_and_late_deadlines"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "provisional_final_selection"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "foreign_english_translation"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "nqa_evaluation_scope_conflict"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "computing_mature_age_exclusion"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "mathematical_literacy_excluded"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "cs_informatics_mathematics"
+        }
+      ],
+      "sharedRequirementKeys": [
+        "nust27_windhoek",
+        "nust27_local_aps",
+        "nust27_senior_certificate",
+        "nust27_abitur"
+      ]
+    },
+    {
+      "key": "nust_ai",
+      "institutionKey": "nust",
+      "name": "Bachelor of Artificial Intelligence",
+      "level": "undergraduate",
+      "field": "Artificial intelligence",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 12",
+        "checkedOn": "2026-12-02"
+      },
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "general_aps_minimum"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_ib_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_gce_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "single_complete_application"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "certified_school_results"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "declaration_guardian"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "undergraduate_application_fees"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "ordinary_and_late_deadlines"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "provisional_final_selection"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "foreign_english_translation"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "nqa_evaluation_scope_conflict"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "computing_mature_age_exclusion"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "mathematical_literacy_excluded"
+        }
+      ],
+      "sharedRequirementKeys": [
+        "nust27_windhoek",
+        "nust27_local_aps",
+        "nust27_senior_certificate",
+        "nust27_abitur"
+      ]
+    },
+    {
+      "key": "nust_cyber",
+      "institutionKey": "nust",
+      "name": "Bachelor of Computer Science in Cyber Security",
+      "level": "undergraduate",
+      "field": "Cyber security",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 12",
+        "checkedOn": "2026-12-02"
+      },
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "general_aps_minimum"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_ib_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_gce_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "single_complete_application"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "certified_school_results"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "declaration_guardian"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "undergraduate_application_fees"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "ordinary_and_late_deadlines"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "provisional_final_selection"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "foreign_english_translation"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "nqa_evaluation_scope_conflict"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "computing_mature_age_exclusion"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "mathematical_literacy_excluded"
+        }
+      ],
+      "sharedRequirementKeys": [
+        "nust27_windhoek",
+        "nust27_local_aps",
+        "nust27_senior_certificate",
+        "nust27_abitur"
+      ]
+    },
+    {
+      "key": "nust_journalism",
+      "institutionKey": "nust",
+      "name": "Bachelor of Journalism and Media Technology",
+      "level": "undergraduate",
+      "field": "Journalism",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 12",
+        "checkedOn": "2026-12-02"
+      },
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "general_aps_minimum"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_ib_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "aps_gce_grade_mapping"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "single_complete_application"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "certified_school_results"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "declaration_guardian"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "undergraduate_application_fees"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "ordinary_and_late_deadlines"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "provisional_final_selection"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "foreign_english_translation"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "nqa_evaluation_scope_conflict"
+        },
+        {
+          "datasetVersion": "official-admissions-nust-utech-2026-10-23-v1",
+          "key": "computing_mature_age_exclusion"
+        }
+      ],
+      "sharedRequirementKeys": [
+        "nust27_windhoek",
+        "nust27_local_aps",
+        "nust27_senior_certificate",
+        "nust27_abitur"
+      ]
+    },
+    {
+      "key": "08bcnh",
+      "institutionKey": "nust",
+      "name": "Bachelor of Computer Science Honours in Communication Networks (08BCNH)",
+      "level": "graduate",
+      "field": "Computer networks",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_cs_hons", "nust27_cs_hons_docs"]
+    },
+    {
+      "key": "08hbcs",
+      "institutionKey": "nust",
+      "name": "Bachelor of Computer Science Honours in Software Development (08HBCS)",
+      "level": "graduate",
+      "field": "Software development",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_cs_hons", "nust27_cs_hons_docs"]
+    },
+    {
+      "key": "08baih",
+      "institutionKey": "nust",
+      "name": "Bachelor of Artificial Intelligence Honours (08BAIH)",
+      "level": "graduate",
+      "field": "Artificial intelligence",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "key": "08bdfh",
+      "institutionKey": "nust",
+      "name": "Bachelor of Digital Forensics Honours (08BDFH)",
+      "level": "graduate",
+      "field": "Digital forensics",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_security_hons"]
+    },
+    {
+      "key": "08bhuh",
+      "institutionKey": "nust",
+      "name": "Bachelor of Human-Computer Interaction Honours (08BHUH)",
+      "level": "graduate",
+      "field": "Human-computer interaction",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "key": "08bish",
+      "institutionKey": "nust",
+      "name": "Bachelor of Information Security Honours (08BISH)",
+      "level": "graduate",
+      "field": "Information security",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_security_hons"]
+    },
+    {
+      "key": "09macs",
+      "institutionKey": "nust",
+      "name": "Master of Computer Science (09MACS)",
+      "level": "graduate",
+      "field": "Computer science",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_masters_research"]
+    },
+    {
+      "key": "10dpcs",
+      "institutionKey": "nust",
+      "name": "Doctor of Philosophy in Computer Science (10DPCS)",
+      "level": "doctoral",
+      "field": "Computer science",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 13",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_phd_research"]
+    },
+    {
+      "key": "08bdah",
+      "institutionKey": "nust",
+      "name": "Bachelor of Data Science Honours (08BDAH)",
+      "level": "graduate",
+      "field": "Data science",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "key": "08bhwi",
+      "institutionKey": "nust",
+      "name": "Bachelor of Informatics Honours in Web Informatics (08BHWI)",
+      "level": "graduate",
+      "field": "Web informatics",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_informatics_hons"]
+    },
+    {
+      "key": "08bhib",
+      "institutionKey": "nust",
+      "name": "Bachelor of Informatics Honours in Business Informatics (08BHIB)",
+      "level": "graduate",
+      "field": "Business informatics",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_informatics_hons"]
+    },
+    {
+      "key": "08bjoh",
+      "institutionKey": "nust",
+      "name": "Bachelor of Journalism and Media Technology Honour (08BJOH)",
+      "level": "graduate",
+      "field": "Journalism and media technology",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "key": "08pgin",
+      "institutionKey": "nust",
+      "name": "Postgraduate Certificate in Informatics (Information Systems Audit) (08PGIN)",
+      "level": "graduate",
+      "field": "Information systems audit",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "key": "09mads",
+      "institutionKey": "nust",
+      "name": "Master of Data Science (09MADS)",
+      "level": "graduate",
+      "field": "Data science",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "key": "09main",
+      "institutionKey": "nust",
+      "name": "Master of Informatics (09MAIN)",
+      "level": "graduate",
+      "field": "Informatics",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_masters_research"]
+    },
+    {
+      "key": "09mjmt",
+      "institutionKey": "nust",
+      "name": "Master of Journalism and Media Technology (09MJMT)",
+      "level": "graduate",
+      "field": "Journalism and media technology",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_masters_research"]
+    },
+    {
+      "key": "10dpin",
+      "institutionKey": "nust",
+      "name": "Doctor of Philosophy in Informatics (10DPIN)",
+      "level": "doctoral",
+      "field": "Informatics",
+      "source": {
+        "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+        "title": "NUST Guide to Prospective Students 2027, printed page 14",
+        "checkedOn": "2026-12-02"
+      },
+      "sharedRequirementKeys": ["nust27_phd_research"]
+    }
+  ],
+  "profiles": [
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "undergraduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_windhoek",
+          "label": "Campus and study routes",
+          "details": "The faculty lists a three-year, face-to-face route at Windhoek Main Campus. Full-time classes run during the day and part-time classes at night. Meeting the published entry criteria leaves admission subject to available places.",
+          "category": "application",
+          "status": "considered",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 11–12",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_local_aps",
+          "label": "NSSC and Cambridge GCSE subject conversion",
+          "details": "For NSSCAS, grades a, b, c, d and e earn 9, 8, 7, 6 and 5 NUST points. Higher Level/HIGCSE grades 1–4 earn 9–6 points. At Ordinary Level/IGCSE, A* earns 8, then A through G earn 7 through 1.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 5",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_senior_certificate",
+          "label": "Senior Certificate subject conversion",
+          "details": "On the Senior Certificate scale, Higher Grade A–F earns 9–4 NUST points and Standard Grade A–F earns 7–2. At Low Grade, A, B, C and D earn 5, 4, 3 and 2. E and F each earn 1.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 5",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_abitur",
+          "label": "German Abitur subject conversion",
+          "details": "Abitur subject results of 14–15, 12–13, 10–11, 8–9, 6–7 and 4–5 correspond to 10, 9, 8, 7, 6 and 5 NUST admission points respectively. The guide gives no conversion below 4.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 5",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "undergraduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_cs_code",
+          "label": "Selecting the 2027 computer science award",
+          "details": "Use the 2027 Windhoek guide’s code 07BCCS for Computer Science. The same table lists Cyber Security under its own code, 07BCCY, with a different Mathematics requirement.",
+          "category": "application",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 12",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "07bccs"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "undergraduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_informat_code",
+          "label": "Selecting the 2027 informatics award",
+          "details": "The School of Informatics lists the first-degree route as 07BAIN for 2027. The postgraduate Informatics honours routes have separate entry requirements.",
+          "category": "application",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 12",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "07bain"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_cs_hons",
+          "label": "Previous computer science study",
+          "details": "A bachelor’s degree in computer science or a related discipline must be at NQF level 7 and carry at least 360 credits.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_cs_hons_docs",
+          "label": "Computing experience and application evidence",
+          "details": "Supply your undergraduate transcript, a CV describing practical and professional computing experience, and a written proposal or statement explaining why you want to pursue further study.",
+          "category": "document",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_security_hons",
+          "label": "Prior qualification for forensics or information security",
+          "details": "Present a computer science bachelor’s degree or an equivalent NQF level 7 qualification from a recognised institution, worth at least 360 credits. Preferred backgrounds include cybersecurity, systems administration and communication networks.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_masters_research",
+          "label": "Evidence of supervised research",
+          "details": "Applicants must show they have previously conducted supervised research.",
+          "category": "experience",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13–14",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_informatics_hons",
+          "label": "Informatics honours entry and evidence",
+          "details": "Present a bachelor’s degree in informatics or an equivalent NQF level 7 qualification worth at least 360 credits. Attach a CV and academic transcripts.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_ai_hons",
+          "label": "Artificial intelligence degree route",
+          "details": "The direct entry qualification is an NQF level 7 bachelor’s degree in artificial intelligence from a recognised institution.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_ai_exam",
+          "label": "Other degrees and the entrance examination",
+          "details": "Candidates with a related level 7 bachelor’s degree may be considered after passing an entrance exam. For a level 7 bachelor’s degree in another field, the guide also specifies professional AI or data science experience and a degree from a recognised institution.",
+          "category": "standardized_test",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "08baih"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_hci_hons",
+          "label": "Previous degree for human-computer interaction",
+          "details": "NUST accepts its bachelor’s degrees in informatics or computer science, or an equivalent NQF level 7 qualification of at least 360 credits from a recognised institution.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "08bhuh"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_cs_masters_degree",
+          "label": "Computing honours prerequisite",
+          "details": "An NQF level 8 honours bachelor’s degree in a field related to computer science is required.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_cs_masters_docs",
+          "label": "Research interest and supporting documents",
+          "details": "Submit transcripts, a CV and a motivation letter specifying your research interest.",
+          "category": "document",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "09macs"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "doctoral",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_cs_phd_degree",
+          "label": "Doctoral prerequisite in computer science",
+          "details": "Present a master’s degree in computer science or a related discipline at NQF level 9.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "10dpcs"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "doctoral",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_informatics_phd_degree",
+          "label": "Doctoral prerequisite in informatics",
+          "details": "Present a master’s degree in informatics or a related discipline at NQF level 9.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "10dpin"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "doctoral",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_phd_research",
+          "label": "Research and evidence for doctoral admission",
+          "details": "Document supervised research undertaken at master’s level. Submit transcripts, a CV and a motivation letter identifying the intended area of research.",
+          "category": "document",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 13–14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_data_hons",
+          "label": "Previous study for data science honours",
+          "details": "Eligible disciplines include computer science, informatics, information systems, statistics, engineering, mathematics and physics. NUST also accepts an equivalent qualification in a related field. The qualification must be at NQF level 7, worth at least 360 credits, from NUST or another recognised institution.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "08bdah"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_journalism_hons",
+          "label": "Prior journalism qualification",
+          "details": "Present a bachelor’s degree in Journalism and Media Technology or an equivalent NQF level 7 qualification.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "08bjoh"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_audit_qualification",
+          "label": "Previous award for information systems audit",
+          "details": "NUST lists a three-year advanced diploma, a bachelor’s degree or an equivalent qualification at NQF level 7.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_audit_experience",
+          "label": "Work experience for the audit certificate",
+          "details": "Two years of relevant work experience are required. Submit a professional CV showing practical and professional experience.",
+          "category": "experience",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "08pgin"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_data_masters",
+          "label": "Qualifying honours subjects",
+          "details": "The honours bachelor’s degree must be in computer science, informatics, information systems, statistics, engineering, mathematics or physics.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_data_masters_assessment",
+          "label": "Mathematics assessment",
+          "details": "All applicants are assessed on mathematics for data science. The guide gives no numerical pass threshold.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_data_masters_documents",
+          "label": "Practical experience and study proposal",
+          "details": "Include a CV describing practical computing, engineering or data-modelling experience. Also submit a written proposal or motivation for further study.",
+          "category": "document",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "09mads"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_informatics_masters",
+          "label": "Prior informatics qualification",
+          "details": "An NQF level 8 honours bachelor’s degree, or an equivalent qualification from a recognised institution, must be in a discipline related to informatics.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        },
+        {
+          "key": "nust27_informatics_masters_documents",
+          "label": "References and research proposal",
+          "details": "Provide a professional CV with at least three references and attach a research proposal.",
+          "category": "document",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "09main"
+    },
+    {
+      "institutionKey": "nust",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "deliveryMode": "unspecified",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "level": "graduate",
+      "notes": "Entry for the 2027 intake. Programme-specific rules follow the cited NUST guide.",
+      "requirements": [
+        {
+          "key": "nust27_journalism_masters",
+          "label": "Prior journalism degree",
+          "details": "Admission requires an NQF level 8 Bachelor of Journalism and Media Technology.",
+          "category": "academic",
+          "status": "required",
+          "source": {
+            "url": "https://www.nust.na/sites/default/files/docs-forms/2027_updated_eFinal_Guide_to_Prospective_Students_2027.pdf",
+            "title": "NUST Guide to Prospective Students 2027, printed page 14",
+            "checkedOn": "2026-12-02"
+          }
+        }
+      ],
+      "programKey": "09mjmt"
+    }
+  ]
+}

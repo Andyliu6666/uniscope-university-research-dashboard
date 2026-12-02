@@ -2,15 +2,15 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282808,
+            "programs": 282827,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4516,
+            "admissionProfiles": 4531,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28308,
+            "admissionRequirements": 28337,
             "financialAidSnapshots": 0,
             "qualificationRequirements": 1726
         },
@@ -196,7 +196,7 @@
             "institutionWidePolicies": 24,
             "institutionsWithReviewedIb": 65,
             "programsWithPublishedTotals": 966,
-            "undergraduateCatalogEntries": 197020
+            "undergraduateCatalogEntries": 197022
         },
         "coreCoverage": {
             "phone": 4078,
@@ -243,31 +243,32 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6288,
-            "profiles": 1539,
+            "facts": 6317,
+            "profiles": 1554,
             "institutions": 123
         }
     },
-    "generatedAt": "2026-12-02T10:04:39Z",
+    "generatedAt": "2026-12-02T10:27:35Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
         "updated": 0,
-        "inserted": 1,
-        "provider": "official_ib",
+        "inserted": 29,
+        "provider": "official_admissions",
         "rejected": 0,
-        "processed": 1,
-        "startedAt": "2026-12-02T10:04:37.895469+00:00",
-        "updatedAt": "2026-12-02T10:04:37.913+00:00",
+        "processed": 29,
+        "startedAt": "2026-12-02T10:27:34.631447+00:00",
+        "updatedAt": "2026-12-02T10:27:34.631447+00:00",
         "checkpoint": {
-            "rowIndex": 1,
-            "sourceRows": 1,
-            "schemaVersion": 1,
-            "createdPrograms": 0
+            "profiles": 16,
+            "admissionFacts": 29,
+            "programsReused": 3,
+            "programsCreated": 19,
+            "priorSharedLinksAdded": 66
         },
-        "finishedAt": "2026-12-02T10:04:37.913+00:00",
-        "artifactSha256": "60a4bd95cee9f0b9d354005eb847a8b37dc3b172a63cb55088e89299d6b20616",
-        "datasetVersion": "official-ib-requirements-erasmus-bsc2-20261202-v1"
+        "finishedAt": "2026-12-02T10:27:34.711+00:00",
+        "artifactSha256": "794ac3befb9b325aef3ef27252f24721a2060017fc1f3385c230874b52752e17",
+        "datasetVersion": "official-admissions-nust-computing-20261202-v1"
     },
     "schemaVersion": 2
 }

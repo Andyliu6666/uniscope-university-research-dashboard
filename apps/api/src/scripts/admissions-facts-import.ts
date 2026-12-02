@@ -1,3 +1,4 @@
+import { catalogueLevelFor } from '../admission-level.js';
 import { createHash } from 'node:crypto';
 import { and, eq, isNull, sql } from 'drizzle-orm';
 import type { Database } from '../db/client.js';
@@ -28,7 +29,7 @@ type School = AdmissionsFactsDataset['institutions'][number];
 
 export const getFactProgramKey = (program: FactProgram) =>
   `name-${createHash('sha256')
-    .update(JSON.stringify([normalizeFactText(program.name), program.level]))
+    .update(JSON.stringify([normalizeFactText(program.name), catalogueLevelFor(program.level)]))
     .digest('hex')}`;
 
 /** Names are matched within one resolved institution. Never choose among ambiguous courses. */
@@ -37,7 +38,7 @@ export function chooseFactProgram(input: FactProgram, candidates: ProgramRow[]) 
   const matching = candidates.filter(
     (row) =>
       (normalizeFactText(row.name) === normalizeFactText(input.name) &&
-        row.level === input.level) ||
+        row.level === catalogueLevelFor(input.level)) ||
       (row.sourceProvider === PROVIDER && row.sourceExternalId === key),
   );
   if (matching.length > 1) throw new Error('Ambiguous programme identity; review required.');
@@ -45,7 +46,7 @@ export function chooseFactProgram(input: FactProgram, candidates: ProgramRow[]) 
   if (
     existing &&
     (normalizeFactText(existing.name) !== normalizeFactText(input.name) ||
-      existing.level !== input.level ||
+      existing.level !== catalogueLevelFor(input.level) ||
       normalizeFactText(existing.field) !== normalizeFactText(input.field))
   )
     throw new Error('Programme metadata conflicts; review rather than overwrite.');
@@ -184,7 +185,11 @@ async function resolveProfile(
   const programId = declaredProgram?.existing?.id ?? profile.programId;
   if (profile.programId) {
     const [program] = await db.select().from(programs).where(eq(programs.id, profile.programId));
-    if (!program || program.universityId !== university.id || program.level !== profile.level)
+    if (
+      !program ||
+      program.universityId !== university.id ||
+      program.level !== catalogueLevelFor(profile.level)
+    )
       throw new Error('The explicit programme must belong to this institution and level.');
   }
   const [existingProfile] =
@@ -364,7 +369,7 @@ export async function importAdmissionsFacts(db: Database, input: unknown, dryRun
         .values({
           universityId: plan.universityId,
           name: plan.input.name,
-          level: plan.input.level,
+          level: catalogueLevelFor(plan.input.level),
           field: plan.input.field,
           academicYear: 'unspecified',
           sourceId,
