@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "official-ib-requirements-leicester-law-20261211-v1",
+  "reviewedOn": "2026-12-10",
+  "institutions": [
+    {
+      "key": "leicester",
+      "name": "University of Leicester",
+      "provider": "ror",
+      "externalId": "04h699437",
+      "countryCode": "GB",
+      "officialDomains": ["le.ac.uk"]
+    }
+  ],
+  "records": [
+    {
+      "institutionKey": "leicester",
+      "program": {
+        "name": "Law LLB (M100)",
+        "field": "Law",
+        "level": "undergraduate",
+        "courseCode": "M100",
+        "url": "https://le.ac.uk/courses/law-llb/2027"
+      },
+      "requirement": {
+        "recordKey": "lei-law-m100-2027",
+        "academicYear": "2027",
+        "intakeTerm": "September",
+        "entryType": "first_year",
+        "applicantType": "all",
+        "applicantContext": "IB Diploma route to the standard Law LLB (M100) in September 2027.",
+        "status": "published",
+        "scoreKind": "typical_offer",
+        "totalMin": 33,
+        "totalMax": null,
+        "scoreScale": 45,
+        "includesCorePoints": null,
+        "hlGrades": [],
+        "subjectNotes": "Without GCSE English Language at grade 4/C or better, achieve at least 4 in English A or 5 in English B. The 2027 UCAS listing accepts English A at Standard Level.",
+        "conditions": "Pass the full IB Diploma. The 2027 course and UCAS pages give this standard offer without a separate overall Higher Level grade profile.",
+        "source": {
+          "title": "University of Leicester · Law LLB, September 2027",
+          "url": "https://le.ac.uk/courses/law-llb/2027",
+          "checkedOn": "2026-12-10",
+          "evidence": "Pass diploma with 33 points."
+        }
+      }
+    }
+  ]
+}

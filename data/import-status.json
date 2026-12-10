@@ -2,17 +2,17 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282827,
+            "programs": 282828,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4531,
+            "admissionProfiles": 4536,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28337,
+            "admissionRequirements": 28364,
             "financialAidSnapshots": 0,
-            "qualificationRequirements": 1726
+            "qualificationRequirements": 1727
         },
         "ibCoverage": {
             "byCountry": [
@@ -186,17 +186,17 @@
                 },
                 {
                     "country": "United Kingdom",
-                    "institutions": 4,
-                    "programs_with_reviewed_ib": 261,
-                    "programs_with_published_totals": 230
+                    "institutions": 5,
+                    "programs_with_reviewed_ib": 262,
+                    "programs_with_published_totals": 231
                 }
             ],
-            "reviewedRecords": 1726,
-            "programsWithReviewedIb": 1510,
+            "reviewedRecords": 1727,
+            "programsWithReviewedIb": 1511,
             "institutionWidePolicies": 24,
-            "institutionsWithReviewedIb": 65,
-            "programsWithPublishedTotals": 966,
-            "undergraduateCatalogEntries": 197022
+            "institutionsWithReviewedIb": 66,
+            "programsWithPublishedTotals": 967,
+            "undergraduateCatalogEntries": 197023
         },
         "coreCoverage": {
             "phone": 4078,
@@ -225,13 +225,13 @@
         "aliasedProfiles": 23827,
         "profileCoverage": {
             "costs": 3865,
-            "programs": 4197,
+            "programs": 4198,
             "research": 27018,
             "deadlines": 1,
-            "admissions": 1974,
+            "admissions": 1975,
             "enrollment": 4068,
             "financialAid": 0,
-            "noStructuredApplicationFacts": 23955
+            "noStructuredApplicationFacts": 23954
         },
         "sourcedProfiles": 28171,
         "identifierCounts": {
@@ -243,32 +243,31 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6317,
-            "profiles": 1554,
-            "institutions": 123
+            "facts": 6344,
+            "profiles": 1559,
+            "institutions": 124
         }
     },
-    "generatedAt": "2026-12-02T10:27:35Z",
+    "generatedAt": "2026-12-10T19:39:01Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
         "updated": 0,
-        "inserted": 29,
-        "provider": "official_admissions",
+        "inserted": 1,
+        "provider": "official_ib",
         "rejected": 0,
-        "processed": 29,
-        "startedAt": "2026-12-02T10:27:34.631447+00:00",
-        "updatedAt": "2026-12-02T10:27:34.631447+00:00",
+        "processed": 1,
+        "startedAt": "2026-12-10T19:39:00.286235+00:00",
+        "updatedAt": "2026-12-10T19:39:00.303+00:00",
         "checkpoint": {
-            "profiles": 16,
-            "admissionFacts": 29,
-            "programsReused": 3,
-            "programsCreated": 19,
-            "priorSharedLinksAdded": 66
+            "rowIndex": 1,
+            "sourceRows": 1,
+            "schemaVersion": 1,
+            "createdPrograms": 0
         },
-        "finishedAt": "2026-12-02T10:27:34.711+00:00",
-        "artifactSha256": "794ac3befb9b325aef3ef27252f24721a2060017fc1f3385c230874b52752e17",
-        "datasetVersion": "official-admissions-nust-computing-20261202-v1"
+        "finishedAt": "2026-12-10T19:39:00.303+00:00",
+        "artifactSha256": "d4943d494ab18870621126d2ec546f052cbc4d0f4a79f4ba26104e250b7671c1",
+        "datasetVersion": "official-ib-requirements-leicester-law-20261211-v1"
     },
     "schemaVersion": 2
 }

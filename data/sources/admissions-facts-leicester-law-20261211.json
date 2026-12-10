@@ -1,0 +1,418 @@
+{
+  "datasetVersion": "official-admissions-facts-leicester-law-20261211-v1",
+  "reviewedOn": "2026-12-10",
+  "institutions": [
+    {
+      "key": "leicester",
+      "name": "University of Leicester",
+      "provider": "ror",
+      "externalId": "04h699437",
+      "countryCode": "GB",
+      "officialDomains": ["le.ac.uk", "www.ucas.com"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "law",
+      "institutionKey": "leicester",
+      "name": "Law LLB (M100)",
+      "level": "undergraduate",
+      "field": "Law",
+      "source": {
+        "title": "University of Leicester · Law LLB, September 2027",
+        "url": "https://le.ac.uk/courses/law-llb/2027",
+        "checkedOn": "2026-12-10"
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "institutionKey": "leicester",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "September",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Standard first-year entry for the September 2027 Law LLB, UCAS M100. Qualification routes are alternatives.",
+      "requirements": [
+        {
+          "key": "lei_law_alevel",
+          "label": "A-level offer",
+          "details": "Typical grades are AAB. General Studies is accepted.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_epq",
+          "label": "A-levels with an EPQ",
+          "details": "The alternative offer is ABB together with a B in the Extended Project Qualification.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_gcse",
+          "label": "GCSE English Language",
+          "details": "English Language requires grade 4 (C) or above. The course also accepts English equivalents.",
+          "category": "language",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_access",
+          "label": "Access to HE",
+          "details": "Pass a relevant diploma with 45 Level 3 credits: 30 at Distinction and 15 at Merit.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_btec",
+          "label": "BTEC National Extended Diploma",
+          "details": "The offer is D*D*D with a strong GCSE record.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_tlevel",
+          "label": "T Level",
+          "details": "Earn a Distinction overall and A in the core. A strong GCSE profile is expected. Check with Admissions that the T Level subject is accepted.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_sh",
+          "label": "Scottish Highers",
+          "details": "The typical offer is AABBB.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_sah",
+          "label": "Scottish Advanced Highers",
+          "details": "The typical offer is AAB.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_irish",
+          "label": "Irish Leaving Certificate",
+          "details": "For Higher Level examinations under the system first awarded in 2017, the listed profile is two H1s and three H2s. Admissions can advise on subject eligibility.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_wales",
+          "label": "Welsh Advanced Skills Baccalaureate",
+          "details": "The WJEC Level 3 award is considered alongside other qualifications.",
+          "category": "academic",
+          "status": "considered",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_ocr",
+          "label": "OCR Cambridge Technical Extended Diploma",
+          "details": "The listed offer is D*D*D with a strong GCSE record.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_canada",
+          "label": "Canadian qualifications",
+          "details": "The school diploma route lists an 80% average. Applicants with Canadian university study are assessed against a C cumulative grade-point average.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_language",
+          "label": "English language evidence",
+          "details": "The IELTS route calls for 6.5 overall and 6.0 in writing. For Canadian secondary school applicants, Grade 12 English at 80% is an accepted English qualification.",
+          "category": "language",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_test",
+          "label": "Law admissions tests",
+          "details": "Leicester requires neither LNAT nor LSAT for this course.",
+          "category": "standardized_test",
+          "status": "not_required",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_selection",
+          "label": "Application review",
+          "details": "Selectors consider exam results, the school reference, personal statement, reasons for studying law and future aspirations. Interviews are unusual.",
+          "category": "application",
+          "status": "considered",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_predicted",
+          "label": "Predicted grades",
+          "details": "Applicants with predictions slightly below the standard offer may apply. Leicester may still set its standard offer conditions.",
+          "category": "application",
+          "status": "considered",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_contextual",
+          "label": "Contextual A-level offers",
+          "details": "For M100, eligible applicants may receive up to two grades below the standard A-level offer. Other qualifications and combinations require individual advice.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Contextual offers in the 2027 cycle",
+            "url": "https://le.ac.uk/policies/admissions/after-applying/undergraduates/your-offer/contextual",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_contextual_criteria",
+          "label": "Contextual offer eligibility",
+          "details": "The 2027 criteria include local-authority care, estrangement, caring responsibilities, free school meals during secondary education, age 21 or older on 1 September, an IMD quintile 1 home postcode, or completion of an approved widening-participation programme.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Contextual offers in the 2027 cycle",
+            "url": "https://le.ac.uk/policies/admissions/after-applying/undergraduates/your-offer/contextual",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_contextual_dual",
+          "label": "Conditional widening-participation offer",
+          "details": "If participation is the applicant’s only qualifying circumstance, Leicester offers standard terms plus reduced terms conditional on programme completion. Recognised schemes include Sutton Trust Pathways, Realising Opportunities and AccessLeicester.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Contextual offers in the 2027 cycle",
+            "url": "https://le.ac.uk/policies/admissions/after-applying/undergraduates/your-offer/contextual",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_ucas",
+          "label": "UCAS application",
+          "details": "Apply for Year 1 using institution L34 and course M100. The equal-consideration deadline is 13 January 2027 for the 27 September start. Later applications depend on places being available.",
+          "category": "application",
+          "status": "required",
+          "source": {
+            "title": "UCAS · University of Leicester M100, 2027 entry",
+            "url": "https://www.ucas.com/explore/courses/50556755-3de3-c3ba-dc43-b7ee16710b4b/law?studyYear=2027",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "law"
+    },
+    {
+      "institutionKey": "leicester",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "September",
+      "entryType": "transfer",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Advanced entry to the standard Law LLB in the 2027 course listing.",
+      "requirements": [
+        {
+          "key": "lei_law_year2",
+          "label": "External applications to year two",
+          "details": "The standard LLB does not accept direct second-year applications. The Law School directs approved partner students to its separate transfer programme.",
+          "category": "application",
+          "status": "required",
+          "source": {
+            "title": "University of Leicester · Law LLB, September 2027",
+            "url": "https://le.ac.uk/courses/law-llb/2027",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "law"
+    },
+    {
+      "institutionKey": "leicester",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "transfer",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Published arrangements for approved UK Law Degree Transfer partners. The Law School does not give an intake year for these terms.",
+      "requirements": [
+        {
+          "key": "lei_law_partners",
+          "label": "Eligible partner programmes",
+          "details": "The listed partners are Brickfields Asia College, Advance Tertiary College and Crescendo International College. Students on equivalent programmes may contact the Law School for an individual assessment.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "title": "Leicester Law School · UK Law Degree Transfer Programme",
+            "url": "https://le.ac.uk/law/study/undergraduate/international/uk-law-degree-transfer-programme",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_partner_year1",
+          "label": "Year-one results for both partner routes",
+          "details": "Pass every first-year subject in a single sitting with a 50% average. On the 1+2 route, the next two years are studied at Leicester.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "Leicester Law School · UK Law Degree Transfer Programme",
+            "url": "https://le.ac.uk/law/study/undergraduate/international/uk-law-degree-transfer-programme",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_partner_year2",
+          "label": "Additional results for 2+1 transfer",
+          "details": "For entry to Leicester’s final year after two partner years, also pass every second-year subject in one sitting with a 60% average.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "title": "Leicester Law School · UK Law Degree Transfer Programme",
+            "url": "https://le.ac.uk/law/study/undergraduate/international/uk-law-degree-transfer-programme",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "lei_law_partner_apply",
+          "label": "Partner transfer application",
+          "details": "Apply directly through the regional manager or use UCAS M100 at L34. Select year two for 1+2 or year three for 2+1.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "title": "Leicester Law School · UK Law Degree Transfer Programme",
+            "url": "https://le.ac.uk/law/study/undergraduate/international/uk-law-degree-transfer-programme",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "law"
+    },
+    {
+      "institutionKey": "leicester",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "international",
+      "notes": "International first-year guidance for US-educated applicants. The country page gives no intake year or Law-specific AP offer.",
+      "requirements": [
+        {
+          "key": "lei_us_ap",
+          "label": "US diploma and Advanced Placement guidance",
+          "details": "The country guide lists a high school diploma averaging C or above and three AP exams, typically graded 4 or 5 depending on the degree. It also refers to an older three-section SAT. Confirm the current test combination and subjects with Admissions before applying.",
+          "category": "standardized_test",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Undergraduate entry for applicants from the USA",
+            "url": "https://le.ac.uk/study/international-students/countries/north-america/usa",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "leicester",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "international",
+      "notes": "US university study and first-year entry to Law. The US country guide does not name a particular intake.",
+      "requirements": [
+        {
+          "key": "lei_law_us_prior",
+          "label": "Prior US university study",
+          "details": "Applicants who completed the first year at a US university may be considered for first-year entry. For Law, Leicester grants no transfer credit or exemptions on this route.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "title": "University of Leicester · Undergraduate entry for applicants from the USA",
+            "url": "https://le.ac.uk/study/international-students/countries/north-america/usa",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "law"
+    }
+  ]
+}
