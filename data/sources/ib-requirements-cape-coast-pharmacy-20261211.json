@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "official-ib-cape-coast-pharmacy-20261211-v1",
+  "reviewedOn": "2026-12-10",
+  "institutions": [
+    {
+      "key": "ucc",
+      "name": "University of Cape Coast",
+      "provider": "ror",
+      "externalId": "0492nfe34",
+      "countryCode": "GH",
+      "officialDomains": ["ucc.edu.gh"]
+    }
+  ],
+  "records": [
+    {
+      "institutionKey": "ucc",
+      "program": {
+        "name": "Doctor of Pharmacy (PharmD)",
+        "field": "Pharmacy",
+        "level": "undergraduate",
+        "courseCode": null,
+        "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy"
+      },
+      "requirement": {
+        "recordKey": "ucc-pharmd-ib-2026",
+        "academicYear": "2026",
+        "intakeTerm": "Not specified",
+        "entryType": "first_year",
+        "applicantType": "all",
+        "applicantContext": "Local and international IB applicants for the regular undergraduate PharmD in the 2026/2027 academic year.",
+        "status": "not_stated_in_source",
+        "scoreKind": null,
+        "totalMin": null,
+        "totalMax": null,
+        "scoreScale": null,
+        "includesCorePoints": null,
+        "hlGrades": [5, 5, 5],
+        "subjectNotes": "Health and Allied Sciences calls for at least 5 in each of three relevant Higher Level subjects. At Standard Level, English/Literature and Mathematics each require at least 4. The notice does not identify the three HL subjects by name.",
+        "conditions": "The School of Pharmacy is part of the College of Health and Allied Sciences. These university subject-grade requirements apply to its regular first-degree route. No overall IB points offer is published in the notice.",
+        "source": {
+          "title": "University of Cape Coast · Regular first-degree entry qualifications, 2026/2027",
+          "url": "https://ucc.edu.gh/announcements/admission-of-regular-first-degree-students-20262027",
+          "checkedOn": "2026-12-10",
+          "evidence": "minimum of grade 5 for Health and Allied Sciences"
+        }
+      }
+    }
+  ]
+}

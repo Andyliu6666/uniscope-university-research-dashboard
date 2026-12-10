@@ -2,17 +2,17 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282828,
+            "programs": 282932,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4536,
+            "admissionProfiles": 4803,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28364,
+            "admissionRequirements": 28789,
             "financialAidSnapshots": 0,
-            "qualificationRequirements": 1727
+            "qualificationRequirements": 1728
         },
         "ibCoverage": {
             "byCountry": [
@@ -73,7 +73,7 @@
                 {
                     "country": "Ghana",
                     "institutions": 3,
-                    "programs_with_reviewed_ib": 24,
+                    "programs_with_reviewed_ib": 25,
                     "programs_with_published_totals": 0
                 },
                 {
@@ -191,12 +191,12 @@
                     "programs_with_published_totals": 231
                 }
             ],
-            "reviewedRecords": 1727,
-            "programsWithReviewedIb": 1511,
+            "reviewedRecords": 1728,
+            "programsWithReviewedIb": 1512,
             "institutionWidePolicies": 24,
             "institutionsWithReviewedIb": 66,
             "programsWithPublishedTotals": 967,
-            "undergraduateCatalogEntries": 197023
+            "undergraduateCatalogEntries": 197127
         },
         "coreCoverage": {
             "phone": 4078,
@@ -243,12 +243,12 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6344,
-            "profiles": 1559,
-            "institutions": 124
+            "facts": 6769,
+            "profiles": 1826,
+            "institutions": 125
         }
     },
-    "generatedAt": "2026-12-10T19:39:01Z",
+    "generatedAt": "2026-12-10T19:52:24Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
@@ -257,17 +257,17 @@
         "provider": "official_ib",
         "rejected": 0,
         "processed": 1,
-        "startedAt": "2026-12-10T19:39:00.286235+00:00",
-        "updatedAt": "2026-12-10T19:39:00.303+00:00",
+        "startedAt": "2026-12-10T19:52:19.85388+00:00",
+        "updatedAt": "2026-12-10T19:52:19.872+00:00",
         "checkpoint": {
             "rowIndex": 1,
             "sourceRows": 1,
             "schemaVersion": 1,
             "createdPrograms": 0
         },
-        "finishedAt": "2026-12-10T19:39:00.303+00:00",
-        "artifactSha256": "d4943d494ab18870621126d2ec546f052cbc4d0f4a79f4ba26104e250b7671c1",
-        "datasetVersion": "official-ib-requirements-leicester-law-20261211-v1"
+        "finishedAt": "2026-12-10T19:52:19.872+00:00",
+        "artifactSha256": "ef36f0ebbebb0755dce54c7180754e0388d3febbae407b9ad4b1b38b395daebc",
+        "datasetVersion": "official-ib-cape-coast-pharmacy-20261211-v1"
     },
     "schemaVersion": 2
 }

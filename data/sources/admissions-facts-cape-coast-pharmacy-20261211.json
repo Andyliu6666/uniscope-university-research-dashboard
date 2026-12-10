@@ -1,0 +1,391 @@
+{
+  "datasetVersion": "official-admissions-facts-cape-coast-pharmacy-20261211-v1",
+  "reviewedOn": "2026-12-10",
+  "institutions": [
+    {
+      "key": "ucc",
+      "name": "University of Cape Coast",
+      "provider": "ror",
+      "externalId": "0492nfe34",
+      "countryCode": "GH",
+      "officialDomains": ["ucc.edu.gh"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "course90",
+      "institutionKey": "ucc",
+      "name": "Doctor of Pharmacy (PharmD)",
+      "level": "undergraduate",
+      "field": "Pharmacy",
+      "source": {
+        "title": "University of Cape Coast · PharmD Pharmacy · regular first-degree catalogue",
+        "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+        "checkedOn": "2026-12-10"
+      },
+      "sharedRequirementKeys": [
+        "ucc_regular26_window",
+        "ucc_regular26_voucher",
+        "ucc_regular26_results",
+        "ucc_regular26_submit",
+        "ucc_regular26_us",
+        "ucc_regular26_certificates",
+        "ucc_regular26_english"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "institutionKey": "ucc",
+      "programId": null,
+      "academicYear": "2026",
+      "intakeTerm": "Not specified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "University-wide first-degree requirements in the 2026/2027 regular application notice. Qualification routes apply to holders of the named certificate.",
+      "requirements": [
+        {
+          "key": "ucc_regular26_window",
+          "category": "application",
+          "label": "2026/2027 application dates",
+          "status": "required",
+          "details": "Voucher sales opened 15 April 2026. The main deadline was 15 June and the supplementary application deadline was 19 June. This cycle has closed.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree admission, 2026/2027",
+            "url": "https://admissions.ucc.edu.gh/announcement/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_regular26_voucher",
+          "category": "financial",
+          "label": "2026/2027 application voucher",
+          "status": "required",
+          "details": "The regular first-degree application notice listed a voucher price of GH₵220.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree admission, 2026/2027",
+            "url": "https://admissions.ucc.edu.gh/announcement/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_regular26_results",
+          "category": "application",
+          "label": "Pending WASSCE results",
+          "status": "required",
+          "details": "Candidates waiting for 2026 WASSCE results had to select the awaiting-results option before entering their exam details. Candidates with results already available had to verify them instead.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree entry qualifications, 2026/2027",
+            "url": "https://ucc.edu.gh/announcements/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_regular26_submit",
+          "category": "application",
+          "label": "Submitting the application",
+          "status": "required",
+          "details": "Keep a printed copy after submitting online. The university instructed applicants to send no hard copy and closed programme changes after submission.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree entry qualifications, 2026/2027",
+            "url": "https://ucc.edu.gh/announcements/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_regular26_us",
+          "category": "academic",
+          "label": "US Grade 12 qualification",
+          "status": "conditional",
+          "details": "The university lists a final grade point of 3.0 for US high school Grade 12 examinations. The notice gives no AP exam count or grade.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree entry qualifications, 2026/2027",
+            "url": "https://ucc.edu.gh/announcements/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_regular26_certificates",
+          "category": "academic",
+          "label": "Assessment of previous qualifications",
+          "status": "conditional",
+          "details": "UCC assesses diplomas, HNDs and professional certificates individually for possible placement at Level 100, 200 or 300. The entry level depends on the qualification assessment.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree entry qualifications, 2026/2027",
+            "url": "https://ucc.edu.gh/announcements/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "ucc",
+      "programId": null,
+      "academicYear": "2026",
+      "intakeTerm": "Not specified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "international",
+      "notes": "Regular first-degree applicants in the 2026/2027 cycle who lack English proficiency evidence.",
+      "requirements": [
+        {
+          "key": "ucc_regular26_english",
+          "category": "language",
+          "label": "English proficiency before enrolment",
+          "status": "conditional",
+          "details": "International applicants without proof of English proficiency must complete an English proficiency course before enrolling.",
+          "source": {
+            "title": "University of Cape Coast · Regular first-degree entry qualifications, 2026/2027",
+            "url": "https://ucc.edu.gh/announcements/admission-of-regular-first-degree-students-20262027",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "ucc",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "Not specified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Programme requirements for the six-year undergraduate PharmD. The School of Pharmacy does not assign an intake year to these selection rules.",
+      "requirements": [
+        {
+          "key": "ucc_pharm_wassce",
+          "category": "academic",
+          "label": "WASSCE route",
+          "status": "conditional",
+          "details": "The catalogue specifies six credits at A1–C6 and an aggregate of 36 or better. Take English, Core Mathematics and either Integrated Science or Social Studies. Biology and Chemistry plus Physics or Elective Mathematics are the detailed science electives.",
+          "source": {
+            "title": "University of Cape Coast · Doctor of Pharmacy catalogue and entry requirements",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_wassce_discrepancy",
+          "category": "academic",
+          "label": "Conflicting WASSCE aggregate on a school page",
+          "status": "considered",
+          "details": "An undated degree page also gives 26 for WASSCE after describing 36 as the university minimum. Confirm the applicable figure with the School alongside the intake-specific selection cutoff.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy degree requirements",
+            "url": "https://sopps.ucc.edu.gh/programmes/doctor-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_sssce",
+          "category": "academic",
+          "label": "SSSCE route",
+          "status": "conditional",
+          "details": "Six A–D credits must total 24 or better. The PharmD catalogue specifies English, Mathematics and Integrated Science as core subjects. For science electives, the School’s shortlisting list specifies Biology and Chemistry with Physics or Elective Mathematics.",
+          "source": {
+            "title": "University of Cape Coast · Doctor of Pharmacy catalogue and entry requirements",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_scale",
+          "category": "academic",
+          "label": "How the aggregate is calculated",
+          "status": "conditional",
+          "details": "The WASSCE conversion assigns 1, 2, 3, 4, 5 and 6 respectively to A1, B2, B3, C4, C5 and C6. On the SSSCE scale, A, B, C and D count as 1, 2, 3 and 4. Lower aggregate scores are stronger.",
+          "source": {
+            "title": "University of Cape Coast · Doctor of Pharmacy catalogue and entry requirements",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_gce_o",
+          "category": "academic",
+          "label": "GCE Ordinary Level",
+          "status": "conditional",
+          "details": "Hold five O-level credits including English and Mathematics. The programme lists Chemistry, Physics and Biology as one science combination, or General Science and Additional General Science with another subject.",
+          "source": {
+            "title": "University of Cape Coast · Doctor of Pharmacy catalogue and entry requirements",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_gce_a",
+          "category": "academic",
+          "label": "GCE Advanced Level",
+          "status": "conditional",
+          "details": "Pass three A-level subjects at grades A–E: Biology, Chemistry and either Physics or Mathematics. Both the O-level and A-level conditions apply.",
+          "source": {
+            "title": "University of Cape Coast · Doctor of Pharmacy catalogue and entry requirements",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_streams",
+          "category": "application",
+          "label": "Regular and awaiting-results streams",
+          "status": "considered",
+          "details": "Applicants with a first degree or an HND are considered through regular admission. The School also has a separate stream for applicants awaiting school examination results.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy undergraduate admissions",
+            "url": "https://sopps.ucc.edu.gh/programmes/undergraduate",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_shortlist",
+          "category": "academic",
+          "label": "School examination weighting",
+          "status": "required",
+          "details": "Shortlisting considers school examination results and other qualifications. The applicant’s examination results account for 40% of the overall admission score.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy undergraduate admissions",
+            "url": "https://sopps.ucc.edu.gh/programmes/undergraduate",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_spat",
+          "category": "standardized_test",
+          "label": "School of Pharmacy Admission Test",
+          "status": "required",
+          "details": "Shortlisted applicants take a computer-based SPAT on the UCC e-learning platform. Biology, Chemistry, Physics and Elective Mathematics are tested. SPAT contributes 40% of the final selection score.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy undergraduate admissions",
+            "url": "https://sopps.ucc.edu.gh/programmes/undergraduate",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_interview",
+          "category": "interview",
+          "label": "Selection interview",
+          "status": "required",
+          "details": "Shortlisted candidates must pass the interview. It accounts for 20% of the score and assesses motivation, communication, critical thinking, personal qualities, understanding of pharmacy and current healthcare issues.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy undergraduate admissions",
+            "url": "https://sopps.ucc.edu.gh/programmes/undergraduate",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_timing",
+          "category": "interview",
+          "label": "Interview timing by stream",
+          "status": "conditional",
+          "details": "The School lists July/October for regular interviews. For the awaiting-results stream, interviews take place after WASSCE results are released.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy undergraduate admissions",
+            "url": "https://sopps.ucc.edu.gh/programmes/undergraduate",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "course90"
+    },
+    {
+      "institutionKey": "ucc",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "Not specified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "international",
+      "notes": "Programme-specific international qualifications. The West African subject list applies only to applicants in that region.",
+      "requirements": [
+        {
+          "key": "ucc_pharm_wafrica",
+          "category": "academic",
+          "label": "West African international qualifications",
+          "status": "conditional",
+          "details": "The School lists grades A1–C4 in Mathematics, English Language, Chemistry, Biology, Physics and other science subjects for international applicants from West Africa.",
+          "source": {
+            "title": "University of Cape Coast · School of Pharmacy undergraduate admissions",
+            "url": "https://sopps.ucc.edu.gh/programmes/undergraduate",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_pharm_equivalent",
+          "category": "academic",
+          "label": "Assessment of foreign qualifications",
+          "status": "considered",
+          "details": "The School Admission Committee may consider equivalent overseas qualifications for admission to the PharmD.",
+          "source": {
+            "title": "University of Cape Coast · Doctor of Pharmacy catalogue and entry requirements",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "course90"
+    },
+    {
+      "institutionKey": "ucc",
+      "programId": null,
+      "academicYear": "2025",
+      "intakeTerm": "Not specified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Published 2025/2026 regular admission cutoffs for Doctor of Pharmacy (PharmD). The year in each category is the examination cohort shown by UCC.",
+      "requirements": [
+        {
+          "key": "ucc_cutoff_90_2025_post_wassce_2025",
+          "category": "academic",
+          "label": "2025/2026 aggregate cutoff · POST-WASSCE (2025)",
+          "status": "conditional",
+          "details": "For Doctor of Pharmacy (PharmD), UCC lists an aggregate cutoff of 9 for POST-WASSCE (2025) in 2025/2026. A lower aggregate is stronger. This figure applies only to that admission category and year.",
+          "source": {
+            "title": "University of Cape Coast · PharmD Pharmacy · regular first-degree catalogue",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        },
+        {
+          "key": "ucc_cutoff_90_2025_awaiting_2024",
+          "category": "academic",
+          "label": "2025/2026 aggregate cutoff · AWAITING (2024)",
+          "status": "conditional",
+          "details": "For Doctor of Pharmacy (PharmD), UCC lists an aggregate cutoff of 8 for AWAITING (2024) in 2025/2026. A lower aggregate is stronger. This figure applies only to that admission category and year.",
+          "source": {
+            "title": "University of Cape Coast · PharmD Pharmacy · regular first-degree catalogue",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "course90"
+    },
+    {
+      "institutionKey": "ucc",
+      "programId": null,
+      "academicYear": "2026",
+      "intakeTerm": "Not specified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Published 2026/2027 regular admission cutoffs for Doctor of Pharmacy (PharmD). The year in each category is the examination cohort shown by UCC.",
+      "requirements": [
+        {
+          "key": "ucc_cutoff_90_2026_awaiting_2025",
+          "category": "academic",
+          "label": "2026/2027 aggregate cutoff · AWAITING (2025)",
+          "status": "conditional",
+          "details": "For Doctor of Pharmacy (PharmD), UCC lists an aggregate cutoff of 10 for AWAITING (2025) in 2026/2027. A lower aggregate is stronger. This figure applies only to that admission category and year.",
+          "source": {
+            "title": "University of Cape Coast · PharmD Pharmacy · regular first-degree catalogue",
+            "url": "https://admissions.ucc.edu.gh/catalogue/programme/pharmd-pharmacy",
+            "checkedOn": "2026-12-10"
+          }
+        }
+      ],
+      "programKey": "course90"
+    }
+  ]
+}
