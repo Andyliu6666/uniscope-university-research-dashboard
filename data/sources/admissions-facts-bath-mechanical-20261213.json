@@ -1,0 +1,1208 @@
+{
+  "datasetVersion": "official-admissions-bath-2027-mechanical-2026-12-13-v1",
+  "reviewedOn": "2026-12-13",
+  "institutions": [
+    {
+      "key": "bath",
+      "name": "University of Bath",
+      "provider": "ror",
+      "externalId": "002h8g185",
+      "countryCode": "GB",
+      "officialDomains": ["bath.ac.uk"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "bath_t120",
+      "institutionKey": "bath",
+      "name": "Mechanical Engineering BEng (Hons)",
+      "level": "undergraduate",
+      "field": "Mechanical Engineering",
+      "source": {
+        "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+        "title": "Bath 2027 · UCAS T120 · Mechanical Engineering BEng (Hons)",
+        "checkedOn": "2026-12-13"
+      },
+      "sharedRequirementKeys": [
+        "bath_27_me_selection",
+        "bath_27_me_alevel",
+        "bath_27_me_alternative",
+        "bath_27_me_welsh",
+        "bath_27_me_cert",
+        "bath_27_me_ap",
+        "bath_27_me_ap_results",
+        "bath_27_me_us_classes",
+        "bath_27_me_us_school",
+        "bath_27_me_associate",
+        "bath_27_me_common",
+        "bath_27_me_btec",
+        "bath_27_me_tlevel",
+        "bath_27_me_access",
+        "bath_27_me_hn",
+        "bath_27_me_mix",
+        "bath_27_me_progress",
+        "bath_27_me_language",
+        "bath_27_me_dates",
+        "bath_27_me_usa_language",
+        "bath_27_me_za",
+        "bath_27_me_be",
+        "bath_27_me_dk",
+        "bath_27_me_de",
+        "bath_27_me_lt",
+        "bath_27_me_my",
+        "bath_27_me_ro",
+        "bath_27_me_it",
+        "bath_27_me_ca",
+        "bath_27_me_qc",
+        "bath_27_me_on",
+        "bath_27_me_nz",
+        "bath_27_me_hu",
+        "bath_27_me_bg",
+        "bath_27_me_au",
+        "bath_27_me_pl",
+        "bath_27_me_cn",
+        "bath_27_me_gr",
+        "bath_27_me_cy",
+        "bath_27_me_fr",
+        "bath_27_me_hk",
+        "bath_27_me_no",
+        "bath_27_me_ie",
+        "bath_27_me_pt",
+        "bath_27_me_se",
+        "bath_27_me_eu",
+        "bath_27_me_sg",
+        "bath_27_me_sg_diploma",
+        "bath_27_me_tr",
+        "bath_27_me_in",
+        "bath_27_me_es",
+        "bath_27_me_extra",
+        "bath_27_me_foundation",
+        "bath_27_me_gcse",
+        "bath_27_me_context",
+        "bath_27_me_sg_advanced"
+      ],
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_contextual"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_ucas_deadline"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english_gcse"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-chemistry-physics-2026-11-18-v1",
+          "key": "bath_27_cp_phys_scottish"
+        }
+      ]
+    },
+    {
+      "key": "bath_t121",
+      "institutionKey": "bath",
+      "name": "Mechanical Engineering BEng (Hons) with professional placement",
+      "level": "undergraduate",
+      "field": "Mechanical Engineering",
+      "source": {
+        "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering-with-professional-placement/",
+        "title": "Bath 2027 · UCAS T121 · Mechanical Engineering BEng (Hons) with professional placement",
+        "checkedOn": "2026-12-13"
+      },
+      "sharedRequirementKeys": [
+        "bath_27_me_selection",
+        "bath_27_me_alevel",
+        "bath_27_me_alternative",
+        "bath_27_me_welsh",
+        "bath_27_me_cert",
+        "bath_27_me_ap",
+        "bath_27_me_ap_results",
+        "bath_27_me_us_classes",
+        "bath_27_me_us_school",
+        "bath_27_me_associate",
+        "bath_27_me_common",
+        "bath_27_me_btec",
+        "bath_27_me_tlevel",
+        "bath_27_me_access",
+        "bath_27_me_hn",
+        "bath_27_me_mix",
+        "bath_27_me_progress",
+        "bath_27_me_placement",
+        "bath_27_me_language",
+        "bath_27_me_dates",
+        "bath_27_me_usa_language",
+        "bath_27_me_za",
+        "bath_27_me_be",
+        "bath_27_me_dk",
+        "bath_27_me_de",
+        "bath_27_me_lt",
+        "bath_27_me_my",
+        "bath_27_me_ro",
+        "bath_27_me_it",
+        "bath_27_me_ca",
+        "bath_27_me_qc",
+        "bath_27_me_on",
+        "bath_27_me_nz",
+        "bath_27_me_hu",
+        "bath_27_me_bg",
+        "bath_27_me_au",
+        "bath_27_me_pl",
+        "bath_27_me_cn",
+        "bath_27_me_gr",
+        "bath_27_me_cy",
+        "bath_27_me_fr",
+        "bath_27_me_hk",
+        "bath_27_me_no",
+        "bath_27_me_ie",
+        "bath_27_me_pt",
+        "bath_27_me_se",
+        "bath_27_me_eu",
+        "bath_27_me_sg",
+        "bath_27_me_sg_diploma",
+        "bath_27_me_tr",
+        "bath_27_me_in",
+        "bath_27_me_es",
+        "bath_27_me_extra",
+        "bath_27_me_foundation",
+        "bath_27_me_gcse",
+        "bath_27_me_context",
+        "bath_27_me_sg_advanced"
+      ],
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_contextual"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_ucas_deadline"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english_gcse"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-chemistry-physics-2026-11-18-v1",
+          "key": "bath_27_cp_phys_scottish"
+        }
+      ]
+    },
+    {
+      "key": "bath_t122",
+      "institutionKey": "bath",
+      "name": "Mechanical Engineering MEng (Hons)",
+      "level": "undergraduate",
+      "field": "Mechanical Engineering",
+      "source": {
+        "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering/",
+        "title": "Bath 2027 · UCAS T122 · Mechanical Engineering MEng (Hons)",
+        "checkedOn": "2026-12-13"
+      },
+      "sharedRequirementKeys": [
+        "bath_27_me_selection",
+        "bath_27_me_alevel",
+        "bath_27_me_alternative",
+        "bath_27_me_welsh",
+        "bath_27_me_cert",
+        "bath_27_me_ap",
+        "bath_27_me_ap_results",
+        "bath_27_me_us_classes",
+        "bath_27_me_us_school",
+        "bath_27_me_associate",
+        "bath_27_me_common",
+        "bath_27_me_btec",
+        "bath_27_me_tlevel",
+        "bath_27_me_access",
+        "bath_27_me_hn",
+        "bath_27_me_mix",
+        "bath_27_me_progress",
+        "bath_27_me_language",
+        "bath_27_me_dates",
+        "bath_27_me_usa_language",
+        "bath_27_me_za",
+        "bath_27_me_be",
+        "bath_27_me_dk",
+        "bath_27_me_de",
+        "bath_27_me_lt",
+        "bath_27_me_my",
+        "bath_27_me_ro",
+        "bath_27_me_it",
+        "bath_27_me_ca",
+        "bath_27_me_qc",
+        "bath_27_me_on",
+        "bath_27_me_nz",
+        "bath_27_me_hu",
+        "bath_27_me_bg",
+        "bath_27_me_au",
+        "bath_27_me_pl",
+        "bath_27_me_cn",
+        "bath_27_me_gr",
+        "bath_27_me_cy",
+        "bath_27_me_fr",
+        "bath_27_me_hk",
+        "bath_27_me_no",
+        "bath_27_me_ie",
+        "bath_27_me_pt",
+        "bath_27_me_se",
+        "bath_27_me_eu",
+        "bath_27_me_sg",
+        "bath_27_me_sg_diploma",
+        "bath_27_me_tr",
+        "bath_27_me_in",
+        "bath_27_me_es",
+        "bath_27_me_extra",
+        "bath_27_me_foundation",
+        "bath_27_me_gcse",
+        "bath_27_me_context",
+        "bath_27_me_sg_advanced"
+      ],
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_contextual"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_ucas_deadline"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english_gcse"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-chemistry-physics-2026-11-18-v1",
+          "key": "bath_27_cp_phys_scottish"
+        }
+      ]
+    },
+    {
+      "key": "bath_t123",
+      "institutionKey": "bath",
+      "name": "Mechanical Engineering MEng (Hons) with professional placement",
+      "level": "undergraduate",
+      "field": "Mechanical Engineering",
+      "source": {
+        "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering-with-professional-placement/",
+        "title": "Bath 2027 · UCAS T123 · Mechanical Engineering MEng (Hons) with professional placement",
+        "checkedOn": "2026-12-13"
+      },
+      "sharedRequirementKeys": [
+        "bath_27_me_selection",
+        "bath_27_me_alevel",
+        "bath_27_me_alternative",
+        "bath_27_me_welsh",
+        "bath_27_me_cert",
+        "bath_27_me_ap",
+        "bath_27_me_ap_results",
+        "bath_27_me_us_classes",
+        "bath_27_me_us_school",
+        "bath_27_me_associate",
+        "bath_27_me_common",
+        "bath_27_me_btec",
+        "bath_27_me_tlevel",
+        "bath_27_me_access",
+        "bath_27_me_hn",
+        "bath_27_me_mix",
+        "bath_27_me_progress",
+        "bath_27_me_placement",
+        "bath_27_me_language",
+        "bath_27_me_dates",
+        "bath_27_me_usa_language",
+        "bath_27_me_za",
+        "bath_27_me_be",
+        "bath_27_me_dk",
+        "bath_27_me_de",
+        "bath_27_me_lt",
+        "bath_27_me_my",
+        "bath_27_me_ro",
+        "bath_27_me_it",
+        "bath_27_me_ca",
+        "bath_27_me_qc",
+        "bath_27_me_on",
+        "bath_27_me_nz",
+        "bath_27_me_hu",
+        "bath_27_me_bg",
+        "bath_27_me_au",
+        "bath_27_me_pl",
+        "bath_27_me_cn",
+        "bath_27_me_gr",
+        "bath_27_me_cy",
+        "bath_27_me_fr",
+        "bath_27_me_hk",
+        "bath_27_me_no",
+        "bath_27_me_ie",
+        "bath_27_me_pt",
+        "bath_27_me_se",
+        "bath_27_me_eu",
+        "bath_27_me_sg",
+        "bath_27_me_sg_diploma",
+        "bath_27_me_tr",
+        "bath_27_me_in",
+        "bath_27_me_es",
+        "bath_27_me_extra",
+        "bath_27_me_foundation",
+        "bath_27_me_gcse",
+        "bath_27_me_context",
+        "bath_27_me_sg_advanced"
+      ],
+      "priorSharedRequirements": [
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_contextual"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_ucas_deadline"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-computing-maths-natural-sciences-2026-11-16-v1",
+          "key": "bath_27_english_gcse"
+        },
+        {
+          "datasetVersion": "official-admissions-bath-2027-chemistry-physics-2026-11-18-v1",
+          "key": "bath_27_cp_phys_scottish"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "September 2027 Mechanical Engineering. Qualification routes are alternatives. The country labels identify education systems, regardless of nationality.",
+      "requirements": [
+        {
+          "key": "bath_27_me_selection",
+          "label": "Selection and UCAS personal statement",
+          "details": "Bath considers past results, recent or predicted grades, subjects and the statement together. Meeting the typical offer does not ensure admission. A UCAS statement must address Mechanical Engineering even for mixed choices. Bath normally disregards supplementary statements. Interviews outside the specified qualification routes are exceptional.",
+          "category": "application",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Selection and UCAS personal statement",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_alevel",
+          "label": "A levels · typical offer",
+          "details": "A*A*A in three A levels, including A* in Mathematics and at least A in Physics. The Advanced Skills Baccalaureate Wales can replace one A level for this offer.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · A levels · typical offer",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_alternative",
+          "label": "A levels · alternative offers",
+          "details": "Outside the contextual route, A*AA or A*A*B with A* in Mathematics and at least A in Physics also requires one of the following. EPQ or IEPQ at A, AS Further Mathematics at A unless taking the full A level, a fourth A level at B where the four include Further Mathematics, or an approved project at the specified grade. Applicants need to meet just one set of offered conditions.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · A levels · alternative offers",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_welsh",
+          "label": "Alternative offer with the Advanced Skills Baccalaureate Wales",
+          "details": "The Welsh award is additional here. A*AAB or A*A*BB across three A levels and the award must include A* in Mathematics, A in Physics and B in the Welsh award.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Alternative offer with the Advanced Skills Baccalaureate Wales",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_cert",
+          "label": "IB Career-related Programme and stand-alone certificates",
+          "details": "Bath assesses IBCP individually. Applicants outside the Diploma may present stand-alone HL certificates alone or with other qualifications. Both routes require the breadth of at least three A levels, either Mathematics course at HL and enough Engineering and Physical Science in the other studies. Diploma candidates normally complete the whole Diploma. No separate IB total is stated for these routes.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · IB Career-related Programme and stand-alone certificates",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_ap",
+          "label": "AP exam offer · Calculus BC and Physics",
+          "details": "The typical range is 5, 5, 5 to 5, 5, 4 on three AP tests. Include 5 in Calculus BC. Meet Physics through Physics 1 at 4 or 5, or through two of Physics 2, Physics C Mechanics and Physics C Electricity and Magnetism at 4 or 5 each. The three-test grade pattern still applies. Only one Calculus test counts. Seminar and Research do not count.",
+          "category": "standardized_test",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · AP exam offer · Calculus BC and Physics",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_ap_results",
+          "label": "AP results and pending tests",
+          "details": "Declare all AP results and future sittings. Bath normally expects school predictions for pending scores and considers the highest score from repeated sittings. Conditional AP offers require College Board results sent to code 7376. A school AP class mark normally cannot replace the exam score unless significant circumstances prevented sitting it.",
+          "category": "document",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/guides/us-qualification-guidance/",
+            "title": "Bath 2027 · US qualifications · AP results and pending tests",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_us_classes",
+          "label": "US class grades and subject equivalence",
+          "details": "Bath may replace each AP result with an A in an approved dual enrolment course (normally at least three credits) or an A in an advanced grade 11 or 12 class at an accredited US school (normally one year or two semesters in the same subject). Each substitution needs distinct academic content and equivalent level and subject coverage. Bath usually counts the strongest three results including essential subjects.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/guides/us-qualification-guidance/",
+            "title": "Bath 2027 · US qualifications · US class grades and subject equivalence",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_us_school",
+          "label": "US High School Diploma and SAT or ACT",
+          "details": "Bath usually reviews grades 9–11 and gives no fixed diploma GPA for the typical offer. SAT or ACT scores may inform assessment if taken. Applicants without them face no penalty. Seek individual guidance for a mix of IB courses and College Board qualifications.",
+          "category": "standardized_test",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · US High School Diploma and SAT or ACT",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_associate",
+          "label": "US Associate Degree",
+          "details": "Bath lists a GPA of 3.5 and assesses the breadth of study and sufficient credit with high grades in Mathematics and Physics individually. For advice, supply both college and school transcripts and pending course details.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · US Associate Degree",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_common",
+          "label": "Common App · first-year eligibility",
+          "details": "For 2027 the Common App closes on 23 June 2027. Applicants must live and study in the US, Canada or Mexico, hold neither British nor Irish citizenship, plan no A levels or other UK-regulated exams this year and make no parallel UCAS application to Bath. Previously completed UK qualifications are allowed. Transfers are excluded.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/guides/us-qualification-guidance/",
+            "title": "Bath 2027 · US qualifications · Common App · first-year eligibility",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_btec",
+          "label": "BTEC National Extended Diploma (RQF)",
+          "details": "D*DD at Level 3 with A* in A-level Mathematics studied alongside it. Bath considers Engineering, Mechanical Engineering and Aerospace Engineering and prefers extensive Physical Science units. For Applied Science, Construction and the Built Environment or Building Services, ask Bath to review optional units before applying.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · BTEC National Extended Diploma (RQF)",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_tlevel",
+          "label": "T Levels",
+          "details": "Bath does not accept T Levels for entry to Mechanical Engineering.",
+          "category": "academic",
+          "status": "not_considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · T Levels",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_access",
+          "label": "Access to HE Diploma and interview",
+          "details": "Pass a Science or Engineering diploma with at least 42 Distinction credits and 3 Merit credits. The Distinctions must include 12 graded Mathematics credits covering calculus and 12 graded Physics credits. Bath interviews suitable Access applicants.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Access to HE Diploma and interview",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_hn",
+          "label": "Engineering HNC or HND · year one",
+          "details": "For Pearson Edexcel Engineering HNC or HND entry, earn a Distinction overall and Distinctions in at least 20 Level 4 Mathematics credits. Also present A-level Mathematics at A or at least 75% in Open University MST124. This route enters the first year.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Engineering HNC or HND · year one",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_mix",
+          "label": "Mixed UK qualifications",
+          "details": "Present the equivalent of at least three A levels, with A-level Mathematics or equivalent and enough Physics, Engineering or Physical Science. Bath considers Level 3 AAQ certificates from Pearson, OCR and WJEC, BTEC QCF or RQF diplomas and extended or subsidiary certificates, and Cambridge Technical Level 3 diplomas or extended certificates alongside A levels.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Mixed UK qualifications",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_progress",
+          "label": "Changing award and ATAS clearance",
+          "details": "Bath allows students to request a move between BEng and MEng up to the end of year two. Joining the MEng, including by transfer, requires an ATAS certificate unless citizenship confers an exemption.",
+          "category": "document",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Changing award and ATAS clearance",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_placement",
+          "label": "Professional placement decision",
+          "details": "Students can decide by the end of year two. Bath helps students apply but does not guarantee a placement.",
+          "category": "application",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering-with-professional-placement/",
+            "title": "Bath 2027 · Mechanical Engineering · Professional placement decision",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_language",
+          "label": "Category C · additional English tests",
+          "details": "Cambridge CPE or CAE requires 180 with at least 169 per component. PTE Academic Online is excluded. LanguageCert Academic or Academic SELT requires 70 with at least 65 per skill. LanguageCert International B2 requires High Pass, at least 101 combined for listening, reading and writing with each at least 33, plus speaking 38. Skill for English SELT needs B2 Pass with Merit overall and in every skill.",
+          "category": "language",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Category C · additional English tests",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_dates",
+          "label": "Category C · dated English scores",
+          "details": "For TOEFL iBT taken through 21 January 2026, Bath lists 90 with each section at least 21. For Duolingo after 1 July 2024, score 120 with speaking, writing and reading each at least 110 and listening at least 105. Through 1 July 2024 the 120 total uses literacy 120, comprehension 130, conversation 115 and production 100. Check test validity separately.",
+          "category": "language",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Category C · dated English scores",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_usa_language",
+          "label": "US High School Diploma · English evidence",
+          "details": "For nationals of an English-speaking country on Bath’s accepted list, passing the US High School Diploma satisfies the English requirement. Others should check Category C for accepted tests, including possible SAT or ACT evidence.",
+          "category": "language",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/guides/us-qualification-guidance/",
+            "title": "Bath 2027 · US qualifications · US High School Diploma · English evidence",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_za",
+          "label": "South Africa · National Senior Certificate",
+          "details": "Five subjects at 7, 7, 7, 6, 6 excluding Life Orientation. Each of Mathematics, Further Studies Mathematics (Standard) and Physical Sciences must reach 85%.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · South Africa · National Senior Certificate",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_be",
+          "label": "Belgium · school reports",
+          "details": "Bath reviews the French, Dutch and German community secondary diplomas individually. Send school reports to admissions for assessment.",
+          "category": "document",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Belgium · school reports",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_dk",
+          "label": "Denmark · STX",
+          "details": "Weighted mean 11. Mathematics A requires 12 and Physics A requires 10.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Denmark · STX",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_de",
+          "label": "Germany · Abitur",
+          "details": "Overall 1.2 with 14 in Mathematics and 13 in Physics. Use the final examination in each subject taken as an exam, otherwise use that subject’s four-semester mean.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Germany · Abitur",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_lt",
+          "label": "Lithuania · Brandos Atestatas",
+          "details": "Overall 9.5 and state examination grades of 95, 95, 90. Include 95 in Mathematics and 90 in Physics.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Lithuania · Brandos Atestatas",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_my",
+          "label": "Malaysia · STPM or UEC",
+          "details": "STPM needs three As including Mathematics and Physics. General Studies does not count and A− cannot replace A. For UEC, present one A1 and five A2 grades including Physics and Advanced Mathematics I or II.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Malaysia · STPM or UEC",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_ro",
+          "label": "Romania · general or theoretical Bacalaureat",
+          "details": "Overall 9.0 and subject grades 9.5, 9.5, 9.0. Mathematics needs 9.5 and Physics 9.0.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Romania · general or theoretical Bacalaureat",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_it",
+          "label": "Italy · Esame di Stato",
+          "details": "Scientific pathway at 98% overall. Final report grades must include 10, 10, 9 across three subjects with Mathematics at 10 and Physics at 9.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Italy · Esame di Stato",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_ca",
+          "label": "Canada · grade 12 outside Ontario, Manitoba and Quebec",
+          "details": "Average 88% in five grade 12 subjects including Physics, Pre-calculus and Calculus. Reach 88% in Physics and 88% in Calculus or its provincial or territorial equivalent. Bath may exclude less academic subjects.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Canada · grade 12 outside Ontario, Manitoba and Quebec",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_qc",
+          "label": "Quebec · pre-university DEC",
+          "details": "Average 88% and reach 88% in each Mathematics and Physics course. Bath lists Arts and Sciences, Science Computer Science and Mathematics, and Science, subject to the Physics courses completed.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Quebec · pre-university DEC",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_on",
+          "label": "Ontario and Manitoba · supplementary Mathematics",
+          "details": "Neither provincial diploma suffices alone. Bath requires more Mathematics, such as an AP Calculus BC exam or an IB HL Mathematics certificate. The provincial route does not specify an additional score for those examples.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Ontario and Manitoba · supplementary Mathematics",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_nz",
+          "label": "New Zealand · NCEA",
+          "details": "Level 3 Diploma with Excellence. Present one Level 3 subject with 18 Excellence credits and two more with 14 Excellence credits each. Include Mathematics and Physics among the three.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · New Zealand · NCEA",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_hu",
+          "label": "Hungary · Érettségi",
+          "details": "All subjects at 5, with 85% in both Higher Mathematics and Higher Physics.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Hungary · Érettségi",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_bg",
+          "label": "Bulgaria · secondary diploma",
+          "details": "Overall 5.8, Mathematics state matriculation 6.0 and Physics 5.8. Continue any offer subject without a state matriculation exam in the final school year.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Bulgaria · secondary diploma",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_au",
+          "label": "Australia · ATAR",
+          "details": "ATAR 94 plus completion of the state or territory school certificate. Bath expects strong Mathematics and Physics at a suitable level and advises applicants to confirm the particular subjects for their jurisdiction.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Australia · ATAR",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_pl",
+          "label": "Poland · Maturity certificate",
+          "details": "Three extended subject results of 90, 90, 85, including Mathematics at 90 and Physics at 85.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Poland · Maturity certificate",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_cn",
+          "label": "China · Gaokao or AST",
+          "details": "Gaokao requires 80% overall, 80% in Mathematics for Science and 80% in Physics. The separate Aptitude Scholastic Test route lists 230, 210, 210 with Mathematics and Physics each at 210.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · China · Gaokao or AST",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_gr",
+          "label": "Greece and private schools in Cyprus · Apolytirion",
+          "details": "Present 19.5 and two A levels with Mathematics A* and Physics A. For Greece, Pan Hellenic examinations cannot replace A levels.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Greece and private schools in Cyprus · Apolytirion",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_cy",
+          "label": "Cyprus · public schools from 2019",
+          "details": "Bath may consider an Apolytirion from a public school without extra A levels depending on stream and advanced subjects. Request an individual assessment.",
+          "category": "academic",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Cyprus · public schools from 2019",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_fr",
+          "label": "France · Baccalauréat",
+          "details": "The general route needs 16 overall. Bath lists 15 overall for the BFI or pre-2024 OIB route. Both require final written speciality grades of 17 each in Mathematics and Physics/Chemistry plus 15 in the Advanced Mathematics option.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · France · Baccalauréat",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_hk",
+          "label": "Hong Kong · HKDSE",
+          "details": "Achieve 5 in core Mathematics, 5 in the Algebra and Calculus extension and 5 in Physics. Reach 4 in English or another elective.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Hong Kong · HKDSE",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_no",
+          "label": "Norway · Vitnemål",
+          "details": "Average 4.8 in common core subjects and 5.2 in six optional programme courses. Achieve 6 in both R1/NS1 and R2/NS2 Mathematics, plus 5 in Physics 1 and Physics 2.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Norway · Vitnemål",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_ie",
+          "label": "Ireland · Leaving Certificate",
+          "details": "Six results of H1, H1, H1, H1, H2, H3 must include H1 in both Mathematics and Applied Mathematics and H2 in Physics.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Ireland · Leaving Certificate",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_pt",
+          "label": "Portugal · secondary certificate",
+          "details": "The certificate alone is insufficient. Bath asks for recognised additional Mathematics study and advises checking its suitability with admissions.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Portugal · secondary certificate",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_se",
+          "label": "Sweden · preparatory diploma",
+          "details": "Pass with A in 200 Mathematics credits covering Mathematics 4 or 5, plus A in both Physics 1 and Physics 2. Earn another 1,000 credits at A and another 600 at B.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Sweden · preparatory diploma",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_eu",
+          "label": "European Baccalaureate",
+          "details": "Overall 88% with 9.0 in five-period Mathematics and 8.5 in four-period Physics.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · European Baccalaureate",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_sg",
+          "label": "Singapore · A levels",
+          "details": "Three H2 grades of A, including A in Mathematics and A in Physics.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Singapore · A levels",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_sg_diploma",
+          "label": "Singapore · three-year polytechnic diploma",
+          "details": "Overall 3.5 with at least B+ in every Mathematics and Physics module. Bath lists Singapore Polytechnic Aeronautical S88 and Mechanical S91, Ngee Ann Aerospace N65 and Mechanical N41, Temasek Aerospace T51 and Nanyang Aeronautical and Aerospace Technology C87.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Singapore · three-year polytechnic diploma",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_tr",
+          "label": "Türkiye · high school diplomas",
+          "details": "For general, private, science and Anatolian high school diplomas, Bath lists 85% CGPA and final-year marks of 85% in Physics and 85% in Calculus or Mathematics.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Türkiye · high school diplomas",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_in",
+          "label": "India · Standard XII",
+          "details": "CBSE or CISCE requires 85% across four subjects with 85% each in Mathematics and Physics. Exclude Physical Education and check other less academic subjects. CBSE requires Mathematics. CISCE also permits Applied Mathematics. Ask Bath to assess other boards.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · India · Standard XII",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_es",
+          "label": "Spain · Título de Bachiller",
+          "details": "Overall 9.2, final-year Mathematics 10 and Physics 9. Take science-stream Mathematics I and II. Social Sciences Mathematics is excluded.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Spain · Título de Bachiller",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_extra",
+          "label": "Qualifications requiring further study",
+          "details": "Bath requires additional preparation for the listed school qualifications from Japan (upper secondary), Russia (Attestat), Thailand (Mathayom Suksa 6), the UAE (Tawjihiyya), South Korea (general high school) and Ukraine (school certificate, EIE or national multi-subject test). This also applies to Nigerian WASSCE, the national senior school certificate and the Nigerian HND. Options include A levels, the IB Diploma or a recognised foundation course.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Qualifications requiring further study",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_foundation",
+          "label": "Foundation progression",
+          "details": "Bath International Study Centre students progress to their chosen course on achieving the relevant pathway grades. Bath reviews foundation years from other UK providers individually, including programmes taught abroad. The course page does not specify the pathway grades.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Foundation progression",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "first_year",
+      "applicantType": "domestic",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "UK fee status and contextual eligibility are both required.",
+      "requirements": [
+        {
+          "key": "bath_27_me_gcse",
+          "label": "GCSE profile in contextual selection",
+          "details": "Bath reviews GCSE performance beyond the English requirement. Depending on individual circumstances, a contextual applicant with mostly grades 6 or B may be considered. This is not a fixed GCSE cutoff.",
+          "category": "academic",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · GCSE profile in contextual selection",
+            "checkedOn": "2026-12-13"
+          }
+        },
+        {
+          "key": "bath_27_me_context",
+          "label": "A levels · contextual offer",
+          "details": "AAA or A*AB, with at least A in both Mathematics and Physics. The Advanced Skills Baccalaureate Wales may replace one A level. Eligible offer holders automatically receive this offer in place of the standard and alternative routes.",
+          "category": "academic",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · A levels · contextual offer",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "transfer",
+      "applicantType": "all",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "Direct second-year consideration based on prior study. Bath assesses the modules individually.",
+      "requirements": [
+        {
+          "key": "bath_27_me_sg_advanced",
+          "label": "Singapore · direct second-year consideration",
+          "details": "Holders of the specified three-year Singapore polytechnic diplomas who meet the diploma offer may be considered for direct year two after individual review of prior course content. Admission to year two is discretionary.",
+          "category": "academic",
+          "status": "considered",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · Singapore · direct second-year consideration",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "Mechanical Engineering BEng (Hons) for September 2027 entry.",
+      "requirements": [
+        {
+          "key": "bath_27_me_t120",
+          "label": "UCAS T120 · BEng",
+          "details": "Use B16 and course code T120 for the 3-year Mechanical Engineering BEng (Hons) starting in September 2027. Bath accepts Home and Overseas applicants.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · UCAS T120 · BEng",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ],
+      "programKey": "bath_t120"
+    },
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "Mechanical Engineering BEng (Hons) with professional placement for September 2027 entry.",
+      "requirements": [
+        {
+          "key": "bath_27_me_t121",
+          "label": "UCAS T121 · BEng with placement",
+          "details": "Use B16 and course code T121 for the 4-year Mechanical Engineering BEng (Hons) with professional placement starting in September 2027. Bath accepts Home and Overseas applicants.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering-with-professional-placement/",
+            "title": "Bath 2027 · Mechanical Engineering · UCAS T121 · BEng with placement",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ],
+      "programKey": "bath_t121"
+    },
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "Mechanical Engineering MEng (Hons) for September 2027 entry.",
+      "requirements": [
+        {
+          "key": "bath_27_me_t122",
+          "label": "UCAS T122 · MEng",
+          "details": "Use B16 and course code T122 for the 4-year Mechanical Engineering MEng (Hons) starting in September 2027. Bath accepts Home and Overseas applicants.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering/",
+            "title": "Bath 2027 · Mechanical Engineering · UCAS T122 · MEng",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ],
+      "programKey": "bath_t122"
+    },
+    {
+      "academicYear": "2027",
+      "intakeTerm": "september",
+      "entryType": "first_year",
+      "applicantType": "all",
+      "institutionKey": "bath",
+      "programId": null,
+      "level": "undergraduate",
+      "notes": "Mechanical Engineering MEng (Hons) with professional placement for September 2027 entry.",
+      "requirements": [
+        {
+          "key": "bath_27_me_t123",
+          "label": "UCAS T123 · MEng with placement",
+          "details": "Use B16 and course code T123 for the 5-year Mechanical Engineering MEng (Hons) with professional placement starting in September 2027. Bath accepts Home and Overseas applicants.",
+          "category": "application",
+          "status": "conditional",
+          "source": {
+            "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering-with-professional-placement/",
+            "title": "Bath 2027 · Mechanical Engineering · UCAS T123 · MEng with placement",
+            "checkedOn": "2026-12-13"
+          }
+        }
+      ],
+      "programKey": "bath_t123"
+    }
+  ]
+}

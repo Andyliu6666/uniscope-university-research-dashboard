@@ -2,17 +2,17 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282932,
+            "programs": 282936,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4803,
+            "admissionProfiles": 4813,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28789,
+            "admissionRequirements": 28850,
             "financialAidSnapshots": 0,
-            "qualificationRequirements": 1728
+            "qualificationRequirements": 1736
         },
         "ibCoverage": {
             "byCountry": [
@@ -187,16 +187,16 @@
                 {
                     "country": "United Kingdom",
                     "institutions": 5,
-                    "programs_with_reviewed_ib": 262,
-                    "programs_with_published_totals": 231
+                    "programs_with_reviewed_ib": 266,
+                    "programs_with_published_totals": 235
                 }
             ],
-            "reviewedRecords": 1728,
-            "programsWithReviewedIb": 1512,
+            "reviewedRecords": 1736,
+            "programsWithReviewedIb": 1516,
             "institutionWidePolicies": 24,
             "institutionsWithReviewedIb": 66,
-            "programsWithPublishedTotals": 967,
-            "undergraduateCatalogEntries": 197127
+            "programsWithPublishedTotals": 971,
+            "undergraduateCatalogEntries": 197131
         },
         "coreCoverage": {
             "phone": 4078,
@@ -243,31 +243,31 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6769,
-            "profiles": 1826,
+            "facts": 6830,
+            "profiles": 1832,
             "institutions": 125
         }
     },
-    "generatedAt": "2026-12-10T19:52:24Z",
+    "generatedAt": "2026-12-13T03:26:32Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
         "updated": 0,
-        "inserted": 1,
+        "inserted": 8,
         "provider": "official_ib",
         "rejected": 0,
-        "processed": 1,
-        "startedAt": "2026-12-10T19:52:19.85388+00:00",
-        "updatedAt": "2026-12-10T19:52:19.872+00:00",
+        "processed": 8,
+        "startedAt": "2026-12-13T03:26:31.170645+00:00",
+        "updatedAt": "2026-12-13T03:26:31.203+00:00",
         "checkpoint": {
-            "rowIndex": 1,
-            "sourceRows": 1,
+            "rowIndex": 8,
+            "sourceRows": 8,
             "schemaVersion": 1,
             "createdPrograms": 0
         },
-        "finishedAt": "2026-12-10T19:52:19.872+00:00",
-        "artifactSha256": "ef36f0ebbebb0755dce54c7180754e0388d3febbae407b9ad4b1b38b395daebc",
-        "datasetVersion": "official-ib-cape-coast-pharmacy-20261211-v1"
+        "finishedAt": "2026-12-13T03:26:31.203+00:00",
+        "artifactSha256": "48b612cebb3b9a97acd20deaa5d66dcfe153486f73c7703f8451be828c6cede3",
+        "datasetVersion": "official-ib-bath-2027-mechanical-2026-12-13-v1"
     },
     "schemaVersion": 2
 }
