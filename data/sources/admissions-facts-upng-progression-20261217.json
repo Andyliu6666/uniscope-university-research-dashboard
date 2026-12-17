@@ -1,0 +1,1725 @@
+{
+  "datasetVersion": "official-admissions-upng-progression-2026-12-17-v1",
+  "reviewedOn": "2026-12-17",
+  "institutions": [
+    {
+      "key": "upng",
+      "name": "University of Papua New Guinea",
+      "provider": "ror",
+      "externalId": "05jxf0p38",
+      "countryCode": "PG",
+      "officialDomains": ["upng.ac.pg"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "econ_hon",
+      "name": "Bachelor of Economics (Honours)",
+      "field": "Economics",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/announcements/488-call-for-applications-bachelor-of-economics-honours-programme",
+        "title": "UPNG · Bachelor of Economics (Honours)",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "key": "emba",
+      "name": "Executive Master of Business Administration (EMBA)",
+      "field": "Business Administration",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/sbpp-programs-courses/postgraduate-programs/application-for-admission-to-postgraduate-programs-2027",
+        "title": "UPNG · Executive Master of Business Administration (EMBA)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": [
+        "upng_grad_close",
+        "upng_grad_fee",
+        "upng_grad_file",
+        "upng_grad_refs",
+        "upng_grad_docs",
+        "upng_grad_decision",
+        "upng_grad_fluency",
+        "upng_management",
+        "upng_return_deadline",
+        "upng_return_documents",
+        "upng_return_fee"
+      ]
+    },
+    {
+      "key": "cpa",
+      "name": "Master of Business Administration – Certified Practising Accountant (MBA-CPA)",
+      "field": "Accounting",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/sbpp-programs-courses/postgraduate-programs/application-for-admission-to-postgraduate-programs-2027",
+        "title": "UPNG · Master of Business Administration – Certified Practising Accountant (MBA-CPA)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": [
+        "upng_grad_close",
+        "upng_grad_fee",
+        "upng_grad_file",
+        "upng_grad_refs",
+        "upng_grad_docs",
+        "upng_grad_decision",
+        "upng_grad_fluency",
+        "upng_return_deadline",
+        "upng_return_documents",
+        "upng_return_fee"
+      ]
+    },
+    {
+      "key": "hrm",
+      "name": "Master of Human Resources Management (MHRM)",
+      "field": "Human Resource Management",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/sbpp-programs-courses/postgraduate-programs/application-for-admission-to-postgraduate-programs-2027",
+        "title": "UPNG · Master of Human Resources Management (MHRM)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": [
+        "upng_grad_close",
+        "upng_grad_fee",
+        "upng_grad_file",
+        "upng_grad_refs",
+        "upng_grad_docs",
+        "upng_grad_decision",
+        "upng_grad_fluency",
+        "upng_management",
+        "upng_return_deadline",
+        "upng_return_documents",
+        "upng_return_fee"
+      ]
+    },
+    {
+      "key": "gdepp",
+      "name": "Graduate Diploma in Economic and Public Policy (GDEPP)",
+      "field": "Economic and Public Policy",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/sbpp-programs-courses/postgraduate-programs/application-for-admission-to-postgraduate-programs-2027",
+        "title": "UPNG · Graduate Diploma in Economic and Public Policy (GDEPP)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": [
+        "upng_grad_close",
+        "upng_grad_fee",
+        "upng_grad_file",
+        "upng_grad_refs",
+        "upng_grad_docs",
+        "upng_grad_decision",
+        "upng_grad_fluency",
+        "upng_return_deadline",
+        "upng_return_documents",
+        "upng_return_fee"
+      ]
+    },
+    {
+      "key": "mepp",
+      "name": "Master of Economic and Public Policy (MEPP)",
+      "field": "Economic and Public Policy",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+        "title": "UPNG · Master of Economic and Public Policy (MEPP)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_return_deadline", "upng_return_documents", "upng_return_fee"]
+    },
+    {
+      "key": "gcba",
+      "name": "Graduate Certificate in Business Administration",
+      "field": "Business Administration",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+        "title": "UPNG · Graduate Certificate in Business Administration",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "key": "gdba",
+      "name": "Graduate Diploma in Business Administration",
+      "field": "Business Administration",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+        "title": "UPNG · Graduate Diploma in Business Administration",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "key": "gdcg",
+      "name": "Graduate Diploma in Corporate Governance",
+      "field": "Corporate Governance",
+      "level": "graduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+        "title": "UPNG · Graduate Diploma in Corporate Governance",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "key": "foundation",
+      "name": "Business and Management Foundation Year",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/sbpp-undergraduate-admission-requirement",
+        "title": "UPNG · Business and Management Foundation Year",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_noas"]
+    },
+    {
+      "key": "acct",
+      "name": "Bachelor of Accounting",
+      "field": "Accounting",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-accounting",
+        "title": "UPNG · Bachelor of Accounting",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "bank",
+      "name": "Bachelor of Business and Management (Major in Banking and Finance)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-management-major-in-banking-finance",
+        "title": "UPNG · Bachelor of Business and Management (Major in Banking and Finance)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress"]
+    },
+    {
+      "key": "business",
+      "name": "Bachelor of Business and Management (Major in Business Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-management-major-in-business-management",
+        "title": "UPNG · Bachelor of Business and Management (Major in Business Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress"]
+    },
+    {
+      "key": "hr",
+      "name": "Bachelor of Business and Management (Major in Human Resource Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-major-in-human-resource-management",
+        "title": "UPNG · Bachelor of Business and Management (Major in Human Resource Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress", "upng_management_pass"]
+    },
+    {
+      "key": "public",
+      "name": "Bachelor of Business and Management (Major in Public Policy Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-management-major-in-public-policy-management",
+        "title": "UPNG · Bachelor of Business and Management (Major in Public Policy Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress", "upng_management_pass"]
+    },
+    {
+      "key": "strategy",
+      "name": "Bachelor of Business and Management (Major in Strategic Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-major-in-strategic-management",
+        "title": "UPNG · Bachelor of Business and Management (Major in Strategic Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress", "upng_management_pass"]
+    },
+    {
+      "key": "tourism",
+      "name": "Bachelor of Business and Management (Major in Tourism & Hospitality Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-major-in-tourism-hospitality-management",
+        "title": "UPNG · Bachelor of Business and Management (Major in Tourism & Hospitality Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress"]
+    },
+    {
+      "key": "prohr",
+      "name": "Bachelor of Business and Management (Professional Program - Major in Human Resource Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-professional-program-major-in-human-resource-management",
+        "title": "UPNG · Bachelor of Business and Management (Professional Program - Major in Human Resource Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "propublic",
+      "name": "Bachelor of Business and Management (Professional Program - Major in Public Policy Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-professional-program-major-in-public-policy-management",
+        "title": "UPNG · Bachelor of Business and Management (Professional Program - Major in Public Policy Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "protourism",
+      "name": "Bachelor of Business and Management (Professional Program - Major in Tourism & Hospitality Management)",
+      "field": "Business and Management",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-professional-program-major-in-tourism-hospitality-management",
+        "title": "UPNG · Bachelor of Business and Management (Professional Program - Major in Tourism & Hospitality Management)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "economics",
+      "name": "Bachelor of Economics",
+      "field": "Economics",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-economics",
+        "title": "UPNG · Bachelor of Economics",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress"]
+    },
+    {
+      "key": "dipacc",
+      "name": "Diploma in Accounting",
+      "field": "Accounting",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/diploma-in-accounting",
+        "title": "UPNG · Diploma in Accounting",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_foundation_progress"]
+    },
+    {
+      "key": "law",
+      "name": "Bachelor of Law",
+      "field": "Law",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/programs-courses/undergraduate-programs/bachelor-of-laws",
+        "title": "UPNG · Bachelor of Law",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_noas"]
+    },
+    {
+      "key": "prosecutions",
+      "name": "Diploma in Law (Prosecutions)",
+      "field": "Law",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/programs-courses/undergraduate-programs/diploma-in-law-prosecutions",
+        "title": "UPNG · Diploma in Law (Prosecutions)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "science",
+      "name": "Science Foundation Year",
+      "field": "Science",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/snps-undergraduate-programs/undergraduate-programs?view=article&id=248:snps-undergraduate-admission-requirements&catid=9",
+        "title": "UPNG · Science Foundation Year",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_noas"]
+    },
+    {
+      "key": "finance",
+      "name": "Bachelor of Public Finance and Accountancy",
+      "field": "Public Finance",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+        "title": "UPNG · Bachelor of Public Finance and Accountancy",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "language",
+      "name": "Diploma in Language and Communication",
+      "field": "Communication",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+        "title": "UPNG · Diploma in Language and Communication",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_noas"]
+    },
+    {
+      "key": "info",
+      "name": "Bachelor of Arts (Information and Communication Science) Professional Studies",
+      "field": "Information and Communication Science",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+        "title": "UPNG · Bachelor of Arts (Information and Communication Science) Professional Studies",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "journalism",
+      "name": "Bachelor of Arts (Journalism) Professional Studies",
+      "field": "Journalism",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+        "title": "UPNG · Bachelor of Arts (Journalism) Professional Studies",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "social",
+      "name": "Bachelor of Arts (Social Work) Professional Studies",
+      "field": "Social Work",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+        "title": "UPNG · Bachelor of Arts (Social Work) Professional Studies",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_portal", "upng_portal_docs", "upng_portal_fee"]
+    },
+    {
+      "key": "med202",
+      "name": "Bachelor of Medicine, Bachelor of Surgery (MBBS)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs/bachelor-of-medicine-bachelor-of-surgery-mbbs",
+        "title": "UPNG · Bachelor of Medicine, Bachelor of Surgery (MBBS)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_sfy", "upng_science_degree", "upng_science_refs"]
+    },
+    {
+      "key": "med203",
+      "name": "Bachelor of Pharmacy (B. Pharm)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=203:bachelor-of-pharmacy&catid=122",
+        "title": "UPNG · Bachelor of Pharmacy (B. Pharm)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_sfy", "upng_science_degree", "upng_science_refs"]
+    },
+    {
+      "key": "med204",
+      "name": "Bachelor of Medical Imaging Science (BMIS)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=204:bachelor-of-medical-imaging-science-bmis&catid=122",
+        "title": "UPNG · Bachelor of Medical Imaging Science (BMIS)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_sfy", "upng_science_degree", "upng_science_refs"]
+    },
+    {
+      "key": "med205",
+      "name": "Bachelor of Medical Laboratory Science (BMLS)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=205:bachelor-of-medical-laboratory-science-bmls&catid=122",
+        "title": "UPNG · Bachelor of Medical Laboratory Science (BMLS)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_sfy", "upng_science_degree", "upng_science_refs"]
+    },
+    {
+      "key": "med206",
+      "name": "Bachelor of Dental Surgery (BDS)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=206:bachelor-of-dental-surgery-bds&catid=122",
+        "title": "UPNG · Bachelor of Dental Surgery (BDS)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_sfy", "upng_science_degree", "upng_science_refs"]
+    },
+    {
+      "key": "med207",
+      "name": "Bachelor of Oral Health (BOH)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=207:bachelor-of-oral-health-boh&catid=122",
+        "title": "UPNG · Bachelor of Oral Health (BOH)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_sfy", "upng_science_degree", "upng_science_refs"]
+    },
+    {
+      "key": "med209",
+      "name": "Bachelor of Clinical Nursing (BCN) - Child Health",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=209:bachelor-of-clinical-nursing-child-health&catid=122",
+        "title": "UPNG · Bachelor of Clinical Nursing (BCN) - Child Health",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med210",
+      "name": "Bachelor of Clinical Nursing (BCN) - Critical Care (Emergency Nursing)",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=210:bachelor-of-clinical-nursing-critical-care-emergency-nursing&catid=122",
+        "title": "UPNG · Bachelor of Clinical Nursing (BCN) - Critical Care (Emergency Nursing)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med211",
+      "name": "Bachelor of Clinical Nursing (BCN) - Critical Care (Intensive Care Nursing)",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=211:bachelor-of-clinical-nursing-critical-care-intensive-care-nursing&catid=122",
+        "title": "UPNG · Bachelor of Clinical Nursing (BCN) - Critical Care (Intensive Care Nursing)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med212",
+      "name": "Bachelor of Clinical Nursing (BCN) - Critical Care (Perioperative)",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=212:bachelor-of-clinical-nursing-critical-care-perioperative&catid=122",
+        "title": "UPNG · Bachelor of Clinical Nursing (BCN) - Critical Care (Perioperative)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med213",
+      "name": "Bachelor of Clinical Nursing (BCN) - Mental Health",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=213:bachelor-of-clinical-nursing-mental-health&catid=122",
+        "title": "UPNG · Bachelor of Clinical Nursing (BCN) - Mental Health",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med214",
+      "name": "Bachelor of Clinical Nursing (BCN) - Midwifery",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=214:bachelor-of-clinical-nursing-midwifery&catid=122",
+        "title": "UPNG · Bachelor of Clinical Nursing (BCN) - Midwifery",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med215",
+      "name": "Bachelor of Nursing (BN) - Management & Education",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=215:bachelor-of-nursing-bn-management-education&catid=122",
+        "title": "UPNG · Bachelor of Nursing (BN) - Management & Education",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med216",
+      "name": "Bachelor of Nursing (BN) - Community Health",
+      "field": "Nursing",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=216:bachelor-of-nursing-community-health&catid=122",
+        "title": "UPNG · Bachelor of Nursing (BN) - Community Health",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_rn", "upng_rn_exp", "upng_rn_endorsement"]
+    },
+    {
+      "key": "med217",
+      "name": "Diploma in Dental Technology (DDT)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=217:diploma-in-dental-technology-ddt&catid=122",
+        "title": "UPNG · Diploma in Dental Technology (DDT)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_health_diplomas"]
+    },
+    {
+      "key": "med218",
+      "name": "Diploma in Anaesthetic Science (DAS)",
+      "field": "Medicine and Health Sciences",
+      "level": "undergraduate",
+      "institutionKey": "upng",
+      "source": {
+        "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=218:diploma-in-anaesthetic-science&catid=122",
+        "title": "UPNG · Diploma in Anaesthetic Science (DAS)",
+        "checkedOn": "2026-12-17"
+      },
+      "sharedRequirementKeys": ["upng_health_diplomas"]
+    }
+  ],
+  "profiles": [
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Economics Honours after a first degree. The 2027 application period has closed.",
+      "requirements": [
+        {
+          "key": "upng_hon_degree",
+          "label": "Prior Economics degree",
+          "category": "academic",
+          "details": "Applicants must already hold a Bachelor of Economics with a GPA of at least 3.0. This is a degree GPA. The notice gives no school examination equivalence.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/announcements/488-call-for-applications-bachelor-of-economics-honours-programme",
+            "title": "UPNG · 2027 Economics Honours call · eligibility",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_hon_close",
+          "label": "Economics Honours · applications closed",
+          "category": "application",
+          "details": "The deadline was 27 November 2026. Submit the completed and signed school form and supporting materials to the Executive Dean of Business and Public Policy.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/announcements/488-call-for-applications-bachelor-of-economics-honours-programme",
+            "title": "UPNG · 2027 Economics Honours call · submission",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_hon_records",
+          "label": "Academic documents and CV",
+          "category": "document",
+          "details": "Supply degree certificates and academic transcripts as copies certified by a Commissioner for Oaths, an updated CV and a passport-size photo taken within the previous three months.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/SBPP/2027_SBPP_BEC_Honours_Application.pdf",
+            "title": "UPNG · 2027 Economics Honours application · p. 2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_hon_refs",
+          "label": "Two sealed references",
+          "category": "document",
+          "details": "Include two letters together in a sealed envelope. One comes from a previous academic institution and one from a reputable person able to assess character and conduct.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/SBPP/2027_SBPP_BEC_Honours_Application.pdf",
+            "title": "UPNG · 2027 Economics Honours application · p. 2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_hon_id",
+          "label": "Expatriate and residence documents",
+          "category": "document",
+          "details": "Expatriates provide copies of relevant passport pages. Include a copy of the permanent resident visa where applicable.",
+          "status": "conditional",
+          "source": {
+            "url": "https://upng.ac.pg/images/SBPP/2027_SBPP_BEC_Honours_Application.pdf",
+            "title": "UPNG · 2027 Economics Honours application · p. 2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_hon_fee",
+          "label": "Application receipt",
+          "category": "financial",
+          "details": "The form requires a receipt for the K50 Economics Honours application fee.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/SBPP/2027_SBPP_BEC_Honours_Application.pdf",
+            "title": "UPNG · 2027 Economics Honours application · p. 2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_hon_review",
+          "label": "Shortlist notification",
+          "category": "application",
+          "details": "The school screens applicants and notifies only shortlisted candidates within a month of closing.",
+          "status": "considered",
+          "source": {
+            "url": "https://upng.ac.pg/images/SBPP/2027_SBPP_BEC_Honours_Application.pdf",
+            "title": "UPNG · 2027 Economics Honours application · p. 2",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "econ_hon"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Initial applications for the named SBPP postgraduate routes. The published deadline has passed.",
+      "requirements": [
+        {
+          "key": "upng_grad_close",
+          "label": "2027 postgraduate applications closed",
+          "category": "application",
+          "details": "The four advertised programmes closed on 30 September 2026. Each choice required a separate application and supporting credentials.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/sbpp-programs-courses/postgraduate-programs/application-for-admission-to-postgraduate-programs-2027",
+            "title": "UPNG · 2027 postgraduate call",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_grad_fee",
+          "label": "New postgraduate application fee",
+          "category": "financial",
+          "details": "Attach the original receipt for K250 per programme. The returning-student fee is separate.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/sbpp-programs-courses/postgraduate-programs/application-for-admission-to-postgraduate-programs-2027",
+            "title": "UPNG · 2027 postgraduate call",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_grad_file",
+          "label": "Qualifications and employment history",
+          "category": "document",
+          "details": "Provide copies of degrees and transcripts certified by a Commissioner for Oaths, current employer confirmation or an updated CV, and an ID photo under three months old. List qualifications from the bachelor’s degree and supervisory or management posts from most recent to earliest.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGSApplication_2027.pdf",
+            "title": "UPNG · 2027 postgraduate application · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_grad_refs",
+          "label": "Three references in a sealed envelope",
+          "category": "document",
+          "details": "Request one letter each from a previous academic institution, the current employer and a person able to attest to character. Referees should explain their relationship to the applicant, give contact details, assess management, communication, strengths and weaknesses, and recommend whether the programme fits the applicant’s career.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGSApplication_2027.pdf",
+            "title": "UPNG · 2027 postgraduate application · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_grad_docs",
+          "label": "Additional documents and declaration",
+          "category": "document",
+          "details": "Sign the declaration. Expatriates include the relevant passport pages. Permanent residents provide a visa copy if applicable. Applicants seeking sponsorship or a scholarship identify the award and funding agency.",
+          "status": "conditional",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGSApplication_2027.pdf",
+            "title": "UPNG · 2027 postgraduate application · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_grad_decision",
+          "label": "Selection and timing",
+          "category": "application",
+          "details": "Only shortlisted applicants are notified, within one month after the deadline.",
+          "status": "considered",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGSApplication_2027.pdf",
+            "title": "UPNG · 2027 postgraduate application · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_grad_fluency",
+          "label": "English and computing",
+          "category": "language",
+          "details": "Applicants need English fluency and computer literacy. These four course descriptions do not specify a numerical English test score.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF pp. 14, 16–19",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_management",
+          "label": "Prior qualification and supervisory experience",
+          "category": "experience",
+          "details": "Present a good first degree from an approved university or equivalent qualifications, plus at least five years of managerial or supervisory experience after the first degree.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF pp. 14, 17",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Initial applications for the named SBPP postgraduate routes. The published deadline has passed.",
+      "requirements": [
+        {
+          "key": "upng_hr_focus",
+          "label": "Human resources experience",
+          "category": "experience",
+          "details": "Experience in human resources development is preferred. The school lists part-time study only.",
+          "status": "recommended",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 17",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "hrm"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Initial applications for the named SBPP postgraduate routes. The published deadline has passed.",
+      "requirements": [
+        {
+          "key": "upng_executives",
+          "label": "Executive MBA applicants",
+          "category": "experience",
+          "details": "The programme is designed for working executives in managerial or supervisory roles. Full-time and part-time study are available.",
+          "status": "considered",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 14",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "emba"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Initial applications for the named SBPP postgraduate routes. The published deadline has passed.",
+      "requirements": [
+        {
+          "key": "upng_accounting",
+          "label": "Accounting background",
+          "category": "academic",
+          "details": "Provide a good first degree from a recognised university in accounting, commerce, finance or a related area, or equivalent qualifications.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 16",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_cpa_membership",
+          "label": "Professional examinations and membership",
+          "category": "academic",
+          "details": "Pass all modules by examination with CPA PNG or another leading accounting body recognised by CPA PNG. Applicants must be financial members of CPA PNG at application.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 16",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_cpa_experience",
+          "label": "Post-degree employment",
+          "category": "experience",
+          "details": "The MBA-CPA route specifies at least five years of managerial or general work experience after the first degree.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 16",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "cpa"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Initial applications for the named SBPP postgraduate routes. The published deadline has passed.",
+      "requirements": [
+        {
+          "key": "upng_policy_degree",
+          "label": "Economics or public policy background",
+          "category": "academic",
+          "details": "Provide a good first degree in Economics or Public Policy from a recognised university, or equivalent qualifications.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 19",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_policy_work",
+          "label": "Management after graduation",
+          "category": "experience",
+          "details": "At least four years of management experience after the first degree are required. The school expects middle or senior management work, including in government, business, banking or non-governmental organisations.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF pp. 18–19",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "gdepp"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Progression described in the 2027 SBPP prospectus. This is not a separate first-year application call.",
+      "requirements": [
+        {
+          "key": "upng_mepp_progress",
+          "label": "Progression from the GDEPP",
+          "category": "academic",
+          "details": "Complete the Graduate Diploma in Economic and Public Policy before entry to the master’s. Choose 30 coursework credits or 15 coursework credits and 15 research credits.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF pp. 19–20",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "mepp"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Progression described in the 2027 SBPP prospectus. This is not a separate first-year application call.",
+      "requirements": [
+        {
+          "key": "upng_certificate",
+          "label": "Executive MBA entry point",
+          "category": "academic",
+          "details": "The certificate uses the Executive MBA admission requirements. The prospectus describes it as a five-core-course award within that pathway.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF pp. 15–16",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "gcba"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Progression described in the 2027 SBPP prospectus. This is not a separate first-year application call.",
+      "requirements": [
+        {
+          "key": "upng_admin_dip",
+          "label": "Progression from the UPNG certificate",
+          "category": "academic",
+          "details": "Complete the academic requirements of UPNG’s Graduate Certificate in Business Administration before entering this diploma.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 16",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "gdba"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "The 2027 prospectus describes eligibility. The separate application call does not list Corporate Governance. Confirm availability with the school.",
+      "requirements": [
+        {
+          "key": "upng_governance",
+          "label": "Prior degree and senior experience",
+          "category": "experience",
+          "details": "Hold a recognised bachelor’s degree in any field and be at least 25 at application. The school requires five years of post-qualification work in academia or middle or senior management in a medium or large organisation, including responsibility for most major management functions.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 22",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_screen",
+          "label": "Suitability and English",
+          "category": "application",
+          "details": "Demonstrate reading, writing and speaking skills in English and undergo the Fit and Proper assessment set by the university and its partner.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 22",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "gdcg"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "graduate",
+      "applicantType": "international",
+      "notes": "The 2027 prospectus describes eligibility. The separate application call does not list Corporate Governance. Confirm availability with the school.",
+      "requirements": [
+        {
+          "key": "upng_outside",
+          "label": "Applicants from outside Papua New Guinea",
+          "category": "language",
+          "details": "For candidates from outside Papua New Guinea the prospectus requires IELTS 6.5 overall with every band at least 6.0.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PostgraduateProspectus_2027.pdf",
+            "title": "UPNG · SBPP 2027 prospectus · PDF p. 22",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "gdcg"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "readmission",
+      "level": "graduate",
+      "applicantType": "all",
+      "notes": "Returning SBPP postgraduate students only. The application period has closed.",
+      "requirements": [
+        {
+          "key": "upng_return_deadline",
+          "label": "Postgraduate re-enrolment closed",
+          "category": "application",
+          "details": "Returning students used separate forms for each listed programme, including MEPP. The deadline was 30 September 2026.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGS_ReEnrollment_2027.pdf",
+            "title": "UPNG · SBPP 2027 re-enrolment form · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_return_documents",
+          "label": "Returning student records",
+          "category": "document",
+          "details": "Attach a withdrawal letter copy and transcript. List previous courses with terms and grades, document prior tuition payments with receipts, and sign the declaration.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGS_ReEnrollment_2027.pdf",
+            "title": "UPNG · SBPP 2027 re-enrolment form · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_return_fee",
+          "label": "Re-enrolment receipt",
+          "category": "financial",
+          "details": "Include the K150 re-enrolment fee receipt for each programme application.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/images/documents/sbpp_docs/SBPP_PGS_ReEnrollment_2027.pdf",
+            "title": "UPNG · SBPP 2027 re-enrolment form · pp. 1–2",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "The school does not identify a specific admission year on this requirements page.",
+      "requirements": [
+        {
+          "key": "upng_found_subjects",
+          "label": "Grade 12 · five subjects",
+          "category": "academic",
+          "details": "Both modes use five subjects. Reach C in Language and Literature or Advanced English. Present Advanced Mathematics at C or General Mathematics at A. Add at least C in three from Economics, Accounting, Business Studies, Geography, Legal Studies, Physics, Chemistry and Biology.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/sbpp-undergraduate-admission-requirement",
+            "title": "UPNG · Grade 12 · five subjects",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_found_internal",
+          "label": "Internal mode · minimum GPA 2.6",
+          "category": "academic",
+          "details": "For internal study the five-subject GPA must reach 2.6. Finish Grade 12 in the current academic year or within the preceding three academic years. Competition for places can raise selection levels.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/sbpp-undergraduate-admission-requirement",
+            "title": "UPNG · Internal mode · minimum GPA 2.6",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_found_external",
+          "label": "External mode · minimum GPA 1.8",
+          "category": "academic",
+          "details": "For external study the same five subjects must average at least 1.8 on the school GPA scale. Applicants may have finished Grade 12 already or be completing it this year.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/sbpp-undergraduate-admission-requirement",
+            "title": "UPNG · External mode · minimum GPA 1.8",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "foundation"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_foundation_progress",
+          "label": "Business foundation progression",
+          "category": "academic",
+          "details": "Complete the Business and Management Foundation Year with an overall GPA of at least 1.75 to apply for the listed routes. Further subject requirements may determine selection.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs",
+            "title": "UPNG · Business foundation progression",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_management_pass",
+          "label": "Management foundation subject",
+          "category": "academic",
+          "details": "For these three majors, achieve at least Pass in Principles of Management.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-major-in-human-resource-management",
+            "title": "UPNG · Human Resources, Public Policy and Strategic Management · Principles of Management",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_sfy",
+          "label": "Science Foundation Year route",
+          "category": "academic",
+          "details": "For MBBS, Oral Health, Dental Surgery, Pharmacy, Medical Laboratory Science and Medical Imaging Science, present good passes in the UPNG Science Foundation Year or equivalent and a GPA of at least 3.50. The school also considers Open Campus, Pacific Adventist University and overseas applicants.",
+          "status": "conditional",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Science Foundation Year route",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_science_degree",
+          "label": "Non-school leavers with a science degree",
+          "category": "academic",
+          "details": "An alternative route requires a completed science-based degree, a final-year GPA of at least 3.5 and at least two years of work after graduation. The published GPA refers to the final degree year.",
+          "status": "conditional",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Non-school leavers with a science degree",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_science_refs",
+          "label": "Science degree route · two recommendations",
+          "category": "document",
+          "details": "Provide strong recommendations from the workplace and from a respected community leader or pastor when applying through the prior science degree route.",
+          "status": "conditional",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Science degree route · two recommendations",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_rn",
+          "label": "Nursing registration and academic evidence",
+          "category": "document",
+          "details": "Provide proof of matriculation or equivalent. Applicants must be practising nurses with current registration from the Nursing Council for PNG.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Nursing registration and academic evidence",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_rn_exp",
+          "label": "Specialist nursing experience",
+          "category": "experience",
+          "details": "Accumulate three years as a registered nurse, including at least one year in the specialty relevant to the selected programme.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Specialist nursing experience",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_rn_endorsement",
+          "label": "Supervisor and employer endorsement",
+          "category": "document",
+          "details": "Document the immediate supervisor’s recommendation for training in the chosen specialty, endorsed by the employer.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Supervisor and employer endorsement",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_bank_subjects",
+          "label": "Banking and Finance · subject grades",
+          "category": "academic",
+          "details": "Reach Credit in Foundation Economics, Introduction to Accounting and Applied Finite Mathematics. Selection favours high GPAs among those meeting the course conditions. The undated page estimates 20–25 places annually.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-management-major-in-banking-finance",
+            "title": "UPNG · Banking and Finance · subject grades",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "bank"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_management_credit",
+          "label": "Management · foundation subject grades",
+          "category": "academic",
+          "details": "The Business Management major requires Credit or better in Principles of Management, Introductory Accounting and Applied Finite Mathematics.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-management-major-in-business-management",
+            "title": "UPNG · Management · foundation subject grades",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "business"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_public_subject",
+          "label": "Public Policy Management · government subject",
+          "category": "academic",
+          "details": "Earn at least Credit in Introduction to Government and Management.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-management-major-in-public-policy-management",
+            "title": "UPNG · Public Policy Management · government subject",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "public"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_strategy_subject",
+          "label": "Strategic Management · government subject",
+          "category": "academic",
+          "details": "Earn at least Pass in Introduction to Government and Management.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-major-in-strategic-management",
+            "title": "UPNG · Strategic Management · government subject",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "strategy"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_tourism_subject",
+          "label": "Tourism and Hospitality · management subject",
+          "category": "academic",
+          "details": "The regular major requires Credit or better in Principles of Management.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-major-in-tourism-hospitality-management",
+            "title": "UPNG · Tourism and Hospitality · management subject",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "tourism"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_professional",
+          "label": "Professional HRM · prior employment",
+          "category": "experience",
+          "details": "The professional programme lists two routes in human resources and administration. Pair a Grade 10 certificate with ten years of experience or a Grade 12 certificate with five years.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-business-and-management-professional-program-major-in-human-resource-management",
+            "title": "UPNG · Professional HRM · prior employment",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "prohr"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_dip_account",
+          "label": "Diploma in Accounting · second-year entry",
+          "category": "academic",
+          "details": "Complete all prescribed foundation courses and reach Credit in both Introductory Accounting (3.12204) and Applied Finite Maths (1.10803). The diploma’s GPA of 2.00 is a graduation condition.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/diploma-in-accounting",
+            "title": "UPNG · Diploma in Accounting · second-year entry",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "dipacc"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_account",
+          "label": "Bachelor of Accounting · third-year entry",
+          "category": "academic",
+          "details": "Complete the UPNG Diploma in Accounting or the Business Studies diploma in Accounting at Port Moresby Business College or Goroka Technical College. The school requires a GPA of at least 2.5 in designated accounting subjects.",
+          "status": "required",
+          "source": {
+            "url": "https://www.upng.ac.pg/sbpp-programs-courses/sbpp-undergraduate-programs/bachelor-of-accounting",
+            "title": "UPNG · Bachelor of Accounting · third-year entry",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "acct"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "The school does not identify a specific admission year on this requirements page.",
+      "requirements": [
+        {
+          "key": "upng_law_grades",
+          "label": "Grade 12 entry · Law",
+          "category": "academic",
+          "details": "Hold or be completing Grade 12 or an equivalent qualification. The minimum GPA is 3.0. Achieve at least B in Advanced or General Mathematics, Language and Literature or Applied English, and other core subjects. Meeting the floor does not ensure selection.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/programs-courses/undergraduate-programs/bachelor-of-laws",
+            "title": "UPNG · Grade 12 entry · Law",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "law"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_law_exp",
+          "label": "Prosecutions · experience and academic record",
+          "category": "experience",
+          "details": "The usual matriculation GPA is 2.75. Applicants need at least two years of relevant work such as investigations, regulatory enforcement or prosecution. A strong GPA and relevant background improve selection prospects.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/programs-courses/undergraduate-programs/diploma-in-law-prosecutions",
+            "title": "UPNG · Prosecutions · experience and academic record",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "prosecutions"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "2027",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Non-school-leaver applications only. Follow the route for the named programme. Re-enrolment uses separate instructions.",
+      "requirements": [
+        {
+          "key": "upng_noas",
+          "label": "DHERST NOAS · non-school leavers",
+          "category": "application",
+          "details": "For the 2027 intake, non-school leavers applying for these listed programmes must use DHERST’s National Online Application System. UPNG excludes manual submissions. The university portal deadline applies to a different list.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+            "title": "UPNG · 2027 non-school-leaver notice · DHERST NOAS · non-school leavers",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_portal",
+          "label": "UPNG portal · 2027 application period closed",
+          "category": "application",
+          "details": "These nine non-school-leaver routes used the UPNG Applicant Portal. The deadline was midnight on 2 October 2026. Only one programme choice was permitted.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+            "title": "UPNG · 2027 non-school-leaver notice · UPNG portal · 2027 application period closed",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_portal_docs",
+          "label": "Supporting documents",
+          "category": "document",
+          "details": "Complete the portal sections and upload scans of all mandatory supporting documents before submission.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+            "title": "UPNG · 2027 non-school-leaver notice · Supporting documents",
+            "checkedOn": "2026-12-17"
+          }
+        },
+        {
+          "key": "upng_portal_fee",
+          "label": "Online payment",
+          "category": "financial",
+          "details": "UPNG considered completed submissions with the K50 online fee paid through BSP Pay. This fee belongs to the UPNG portal route.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/announcements/484-2027-undergraduate-admissions-non-school-leaver-re-enrolment-applications",
+            "title": "UPNG · 2027 non-school-leaver notice · Online payment",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Entry with previous qualifications, foundation study or work experience. The reviewed criteria do not specify an intake year.",
+      "requirements": [
+        {
+          "key": "upng_mbbs_selection",
+          "label": "MBBS selection · undated guidance",
+          "category": "application",
+          "details": "The MBBS page asks for a higher GPA on the prior science degree route without setting an additional figure. It lists 50 UPNG places and five each for Pacific Adventist University, Pacific Island universities and non-school leavers. Confirm the applicable intake before relying on the allocation.",
+          "status": "considered",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs/bachelor-of-medicine-bachelor-of-surgery-mbbs",
+            "title": "UPNG · MBBS selection · undated guidance",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "med202"
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "The school does not identify a specific admission year on this requirements page.",
+      "requirements": [
+        {
+          "key": "upng_health_diplomas",
+          "label": "Grade 12 · technical diplomas",
+          "category": "academic",
+          "details": "Complete Grade 12 with a combination of B and C grades or a GPA of at least 2.50. The school also expects manual dexterity and interpersonal skills.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Grade 12 · technical diplomas",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "institutionKey": "upng",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "The school does not identify a specific admission year on this requirements page.",
+      "requirements": [
+        {
+          "key": "upng_anaesthesia",
+          "label": "Anaesthetic Science · professional prerequisites",
+          "category": "experience",
+          "details": "Attend nursing college or equivalent, work for more than five years in a recognised hospital as an anaesthetic technical officer or operating theatre nurse, and obtain an employer recommendation for training.",
+          "status": "required",
+          "source": {
+            "url": "https://upng.ac.pg/smhs-programs-courses/smhs-undergraduate-programs?view=article&id=399:smhs-undergraduate-admission-requirements&catid=17",
+            "title": "UPNG · Anaesthetic Science · professional prerequisites",
+            "checkedOn": "2026-12-17"
+          }
+        }
+      ],
+      "programKey": "med218"
+    }
+  ]
+}
