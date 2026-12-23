@@ -17,6 +17,7 @@
     "import": "tsx src/scripts/import-universities.ts",
     "import:ib": "tsx src/scripts/import-ib-requirements.ts",
     "import:admissions-facts": "tsx src/scripts/import-admissions-facts.ts",
+    "withdraw:score": "tsx src/scripts/withdraw-admission-score.ts",
     "refresh:citations": "tsx src/scripts/refresh-admissions-citations.ts",
     "build:ror-core": "tsx src/scripts/build-ror-core-artifact.ts",
     "build:openalex-research": "tsx src/scripts/build-openalex-institution-artifact.ts",

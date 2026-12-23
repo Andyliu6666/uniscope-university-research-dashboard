@@ -1,4 +1,13 @@
-# Admissions checkpoint — 2026-12-17
+# Admissions checkpoint — 2026-12-23
+
+## University of Bath · September 2027 engineering
+
+1. Matched the previous Papua New Guinea checkpoint with the live database and GitHub revision. Bath listed 89 programmes, including the four Mechanical Engineering awards T120–T123. There were no entries for the other 16 courses in the [department directory](https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/).
+2. Compared all 20 course pages and seven supporting pages. The [Aerospace BEng](https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-aerospace-engineering/) and the other new routes publish a typical IB offer of 36 with HL 776, including Mathematics 7 and Physics 6. The contextual offer retains 36 with HL 666 or 765 including at least 6 each in Mathematics and Physics. Kept the exceptional SL Physics 7 conditions separate. These are offers, with no universal admission guarantee.
+3. Linked A-level, AP and national qualification routes only where supported. Separated the [selection guide](https://www.bath.ac.uk/corporate-information/admissions-for-a-level-students-for-mechanical-engineering/), optional projects, English evidence and advanced entry. The four original Mechanical Engineering pages now mark Italy’s Esame di Stato as under review. Withdrew the old 98% rule from display before linking the reviewed notice to the new courses.
+4. Validated the correction, general requirements and IB records. Restored a verified backup in a separate database. Confirmed that importing the new links before the correction fails. Rehearsed each write and repeat. The live import matched the rehearsal. Added 16 programmes, 50 general rules and 32 IB offers, with 660 new-rule associations and 984 links to previously stored rules.
+5. Checked all 20 programmes through 78 live API queries and rendered 60 admission scopes and 40 IB offers in WebKit. Verified application groups, entry years, transfer conditions and the separate RCSI historical points guide. Repeat imports left the database unchanged. The post-import backup passed a full read. Totals reached 28,171 institutions, 282,998 programmes, 28,959 admission requirements and 1,768 reviewed IB records. See the [source review and replay instructions](research/BATH_ENGINEERING_20261223.md).
+6. Continue in West Africa with the University of The Gambia (ROR 038tkkk06), which currently has no programmes or admission profiles. Start with [Law LL.B.](https://www.utg.edu.gm/schools-faculties/law/) and the [university criteria](https://www.utg.edu.gm/utg-undergraduate-admission-criteria/). Check the conflicting Mathematics wording. Keep the faculty examination, first-degree CGPA, A-level or diploma route and internal transfers separate. The 2026/27 first-semester application deadline has passed.
 
 ## University of Papua New Guinea · Economics Honours and related pathways
 

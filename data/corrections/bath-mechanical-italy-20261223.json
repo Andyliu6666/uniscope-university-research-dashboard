@@ -1,0 +1,52 @@
+{
+  "datasetVersion": "official-bath-italy-withdrawal-2026-12-23-v1",
+  "reviewedOn": "2026-12-23",
+  "institution": {
+    "ror": "002h8g185",
+    "countryCode": "GB",
+    "officialDomains": ["bath.ac.uk"]
+  },
+  "originalDatasetVersion": "official-admissions-bath-2027-mechanical-2026-12-13-v1",
+  "scope": {
+    "academicYear": "2027",
+    "intakeTerm": "september",
+    "entryType": "first_year",
+    "level": "undergraduate",
+    "applicantType": "all",
+    "deliveryMode": "unspecified"
+  },
+  "fact": {
+    "key": "bath_27_me_it",
+    "label": "Italy · Esame di Stato",
+    "details": "Scientific pathway at 98% overall. Final report grades must include 10, 10, 9 across three subjects with Mathematics at 10 and Physics at 9.",
+    "category": "academic",
+    "status": "conditional",
+    "source": {
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+      "title": "Bath 2027 · Mechanical Engineering · Italy · Esame di Stato",
+      "checkedOn": "2026-12-13"
+    }
+  },
+  "programs": [
+    {
+      "name": "Mechanical Engineering BEng (Hons)",
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering/",
+      "sha256": "6975dd2c59137737000f36b371a0f5d41c801935c412b2ae9c905c8b56399bde"
+    },
+    {
+      "name": "Mechanical Engineering BEng (Hons) with professional placement",
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-mechanical-engineering-with-professional-placement/",
+      "sha256": "7461fc6247184a773ab681c32d70d3fa88d40adba4bfa450c00cf98bf1aa2406"
+    },
+    {
+      "name": "Mechanical Engineering MEng (Hons)",
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering/",
+      "sha256": "a4ead218a4a095cea40cc26d1a4f26f6c39797a66132062fe2decd4214abc173"
+    },
+    {
+      "name": "Mechanical Engineering MEng (Hons) with professional placement",
+      "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/meng-mechanical-engineering-with-professional-placement/",
+      "sha256": "9b94fb2ad502a37176d7c78bca16a8578d31f6591cc94014819ce2419a91f4f4"
+    }
+  ]
+}

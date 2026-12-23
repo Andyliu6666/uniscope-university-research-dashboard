@@ -39,6 +39,23 @@ Use optional `priorSharedRequirements` on a programme to link to an earlier offi
 
 The importer adds these associations to the prior fact's programme IDs in the same transaction as the new catalogue entries and ledger. It retains earlier associations, requirement text and citations. The preview reports `priorSharedLinksAdded`, and a complete repeat reports zero. Both reference fields are optional without defaults so completed artifact hashes still match.
 
+### Assign a rule to a reviewed group
+
+If several programmes share a set of references, list their exact keys in a top-level `linkGroups` array. A group may contain `sharedRequirementKeys`, `priorSharedRequirements` or both. Here is one group from the [Bath engineering dataset](../data/sources/admissions-facts-bath-engineering-20261223.json).
+
+```json
+{
+  "programKeys": ["bath_t100", "bath_t101", "bath_t102", "bath_t103"],
+  "sharedRequirementKeys": ["bath_27_eng_malaysia"]
+}
+```
+
+This assigns the Malaysian diploma assessment only to the four named Aerospace courses. Explicitly check every programme page before including its key. A group must stay within one institution and level. The importer expands groups before checking for duplicate or missing references, applying each list’s 200-reference limit and calculating the import hash. A programme can appear in several groups if the references are distinct.
+
+### When an official score is withdrawn
+
+Leave the original artifact unchanged. If the university has placed a previously published numeric academic threshold under review, use the [reviewed withdrawal procedure](research/BATH_ENGINEERING_20261223.md#withdraw-a-score-safely). A normal fact import still rejects conflicting text. The separate citation workflow remains limited to source changes.
+
 ## Qualification scores
 
 Use the IB artifact for structured Diploma totals. Score kinds include `competitive_reference` for published application benchmarks and `historical_reference` for score bands compiled from earlier admissions. Record a minimum only where the source establishes it as an eligibility threshold. A-level grade combinations and AP exam counts, grades and companion tests use reviewed admissions facts. Use the same catalogue name and profile scope so the IB importer can reuse the programme identity. See the [Hong Kong batch](research/HONG_KONG_QUALIFICATIONS_20261113.md).

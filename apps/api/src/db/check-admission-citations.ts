@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { and, eq } from 'drizzle-orm';
 import { getConfig } from '../config.js';
+import { withdrawAdmissionScore, withdrawalNotice } from '../scripts/admission-score-withdrawal.js';
 import { refreshAdmissionsCitations } from '../scripts/admissions-citation-refresh.js';
 import { citationRefreshSchema } from '../scripts/admissions-citation-format.js';
 import { createDb } from './client.js';
@@ -218,8 +219,87 @@ try {
     .from(admissionRequirements)
     .where(eq(admissionRequirements.id, requirement.id));
   assert.deepEqual(repeated, changed);
+
+  const [shared] = await connection.db
+    .insert(admissionProfiles)
+    .values({
+      universityId: university.id,
+      ...scope,
+      sourceId: changed.sourceId,
+    })
+    .returning();
+  assert(shared);
+  const score = {
+    ...fact,
+    key: 'shared_grade',
+    details: 'Overall minimum 85%.',
+    source: replacement,
+  };
+  const [rule] = await connection.db
+    .insert(admissionRequirements)
+    .values({
+      admissionProfileId: shared.id,
+      requirementKey: score.key,
+      category: score.category,
+      label: score.label,
+      status: score.status,
+      details: score.details,
+      sourceId: changed.sourceId,
+      verifiedAt: changed.verifiedAt,
+      sourceFlags: { ...changed.sourceFlags, sharedProgramIds: [course.id] },
+    })
+    .returning();
+  assert(rule);
+  const correction = {
+    datasetVersion: `withdraw-${id}`,
+    reviewedOn: '2026-03-01',
+    institution: input.institution,
+    originalDatasetVersion: 'fixture-v1',
+    scope,
+    fact: {
+      ...score,
+      source: { url: replacement.url, title: replacement.title, checkedOn: replacement.checkedOn },
+    },
+    programs: [{ name: course.name, url: replacement.url, sha256: 'c'.repeat(64) }],
+  };
+  const readRule = async () =>
+    (
+      await connection.db
+        .select()
+        .from(admissionRequirements)
+        .where(eq(admissionRequirements.id, rule.id))
+    )[0];
+  assert.equal((await withdrawAdmissionScore(connection.db, correction, true)).mode, 'dry-run');
+  await assert.rejects(
+    withdrawAdmissionScore(
+      connection.db,
+      { ...correction, fact: { ...correction.fact, details: 'Overall minimum 80%.' } },
+      false,
+    ),
+    /Original score/,
+  );
+  await assert.rejects(
+    withdrawAdmissionScore(
+      connection.db,
+      { ...correction, programs: [{ ...correction.programs[0], name: 'Different course' }] },
+      false,
+    ),
+    /Unverified course/,
+  );
+  assert.deepEqual(await readRule(), rule);
+  assert.equal((await withdrawAdmissionScore(connection.db, correction, false)).updated, 1);
+  const corrected = await readRule();
+  assert(corrected);
+  assert.equal(corrected.status, 'unknown');
+  assert.equal(corrected.details, withdrawalNotice);
+  assert.deepEqual(corrected.sourceFlags.sharedProgramIds, [course.id]);
+  assert.equal(
+    (await withdrawAdmissionScore(connection.db, correction, false)).mode,
+    'already-completed',
+  );
+  assert.deepEqual(await readRule(), corrected);
   console.log(
-    'Citation transaction rollback, source-reference protection, content preservation and repeat safety passed.',
+    'Citation transaction rollback, source-reference protection, content preservation, score withdrawal and repeat safety passed.',
   );
 } finally {
   await connection.db.delete(universities).where(eq(universities.slug, `citation-fixture-${id}`));
@@ -229,6 +309,14 @@ try {
       and(
         eq(importRuns.provider, 'official_citation_refresh'),
         eq(importRuns.datasetVersion, datasetVersion),
+      ),
+    );
+  await connection.db
+    .delete(importRuns)
+    .where(
+      and(
+        eq(importRuns.provider, 'official_score_withdrawal'),
+        eq(importRuns.datasetVersion, `withdraw-${id}`),
       ),
     );
   await connection.close();

@@ -2,17 +2,17 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282982,
+            "programs": 282998,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4841,
+            "admissionProfiles": 4873,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28909,
+            "admissionRequirements": 28959,
             "financialAidSnapshots": 0,
-            "qualificationRequirements": 1736
+            "qualificationRequirements": 1768
         },
         "ibCoverage": {
             "byCountry": [
@@ -187,16 +187,16 @@
                 {
                     "country": "United Kingdom",
                     "institutions": 5,
-                    "programs_with_reviewed_ib": 266,
-                    "programs_with_published_totals": 235
+                    "programs_with_reviewed_ib": 282,
+                    "programs_with_published_totals": 251
                 }
             ],
-            "reviewedRecords": 1736,
-            "programsWithReviewedIb": 1516,
+            "reviewedRecords": 1768,
+            "programsWithReviewedIb": 1532,
             "institutionWidePolicies": 24,
             "institutionsWithReviewedIb": 66,
-            "programsWithPublishedTotals": 971,
-            "undergraduateCatalogEntries": 197169
+            "programsWithPublishedTotals": 987,
+            "undergraduateCatalogEntries": 197185
         },
         "coreCoverage": {
             "phone": 4078,
@@ -243,31 +243,31 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6889,
-            "profiles": 1860,
+            "facts": 6939,
+            "profiles": 1876,
             "institutions": 126
         }
     },
-    "generatedAt": "2026-12-17T14:02:55Z",
+    "generatedAt": "2026-12-23T04:47:31Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
         "updated": 0,
-        "inserted": 59,
-        "provider": "official_admissions",
+        "inserted": 32,
+        "provider": "official_ib",
         "rejected": 0,
-        "processed": 59,
-        "startedAt": "2026-12-17T14:02:43.993369+00:00",
-        "updatedAt": "2026-12-17T14:02:43.993369+00:00",
+        "processed": 32,
+        "startedAt": "2026-12-23T04:46:55.607955+00:00",
+        "updatedAt": "2026-12-23T04:46:55.68+00:00",
         "checkpoint": {
-            "profiles": 28,
-            "admissionFacts": 59,
-            "programsReused": 0,
-            "programsCreated": 46
+            "rowIndex": 32,
+            "sourceRows": 32,
+            "schemaVersion": 1,
+            "createdPrograms": 0
         },
-        "finishedAt": "2026-12-17T14:02:44.133+00:00",
-        "artifactSha256": "1f03a8365a90ce34496c54a6818bc66f915885836297b21384b4138c3d98d0cd",
-        "datasetVersion": "official-admissions-upng-progression-2026-12-17-v1"
+        "finishedAt": "2026-12-23T04:46:55.68+00:00",
+        "artifactSha256": "8ca753ce32c8dd5ae489ed012ca5bdd453bd5e854bcf36cd17709da274d423ea",
+        "datasetVersion": "official-ib-bath-2027-engineering-2026-12-23-v1"
     },
     "schemaVersion": 2
 }

@@ -58,7 +58,7 @@ export const admissionFactSchema = z.strictObject({
   details: text(6000),
   source,
 });
-const profileSchema = z.strictObject({
+export const admissionFactProfileSchema = z.strictObject({
   institutionKey: text(80),
   programId: z.uuid().nullable(),
   programKey: text(80).optional(),
@@ -73,7 +73,7 @@ const profileSchema = z.strictObject({
   requirements: z.array(admissionFactSchema).min(1).max(100),
 });
 export type AdmissionFact = z.infer<typeof admissionFactSchema>;
-export type FactProfile = z.infer<typeof profileSchema>;
+export type FactProfile = z.infer<typeof admissionFactProfileSchema>;
 export type FactProgram = z.infer<typeof programSchema>;
 export const factScope = (profile: FactProfile) =>
   JSON.stringify([
@@ -106,9 +106,70 @@ export const admissionFactsDatasetSchema = z
       )
       .min(1)
       .max(50),
-    profiles: z.array(profileSchema).max(50),
+    profiles: z.array(admissionFactProfileSchema).max(50),
     // No default: adding an empty array would change previously reviewed artifact hashes.
     programs: z.array(programSchema).min(1).max(50).optional(),
+    // One explicit membership list for rules shared by a reviewed set of programmes.
+    linkGroups: z
+      .array(
+        z.strictObject({
+          programKeys: z.array(text(80)).min(1).max(50),
+          sharedRequirementKeys: programSchema.shape.sharedRequirementKeys,
+          priorSharedRequirements: programSchema.shape.priorSharedRequirements,
+        }),
+      )
+      .min(1)
+      .max(50)
+      .optional(),
+  })
+  .transform(({ linkGroups, ...dataset }, ctx) => {
+    // Leave older artifacts byte-for-byte stable after parsing. The ledger hashes this result.
+    if (!linkGroups) return dataset;
+    const byKey = new Map(dataset.programs?.map((p) => [p.key, p]));
+    for (const group of linkGroups) {
+      const members = group.programKeys.map((key) => byKey.get(key));
+      if (
+        (!group.sharedRequirementKeys && !group.priorSharedRequirements) ||
+        new Set(group.programKeys).size !== members.length ||
+        members.some(
+          (p) =>
+            !p || p.institutionKey !== members[0]?.institutionKey || p.level !== members[0]?.level,
+        )
+      ) {
+        ctx.addIssue({
+          code: 'custom',
+          message:
+            'Link groups require references and distinct known programmes at one institution and level.',
+        });
+        return z.NEVER;
+      }
+      for (const p of members) {
+        if (!p) return z.NEVER;
+        if (group.sharedRequirementKeys)
+          p.sharedRequirementKeys = [
+            ...(p.sharedRequirementKeys ?? []),
+            ...group.sharedRequirementKeys,
+          ];
+        if (group.priorSharedRequirements)
+          p.priorSharedRequirements = [
+            ...(p.priorSharedRequirements ?? []),
+            ...group.priorSharedRequirements,
+          ];
+        if (
+          (p.sharedRequirementKeys?.length ?? 0) > 200 ||
+          (p.priorSharedRequirements?.length ?? 0) > 200
+        ) {
+          ctx.addIssue({
+            code: 'custom',
+            message: 'Expanded programme references exceed the 200 per-list limit.',
+          });
+          return z.NEVER;
+        }
+      }
+    }
+    // Normalize field order for direct, CLI and expanded-artifact imports.
+    if (dataset.programs) dataset.programs = dataset.programs.map((p) => programSchema.parse(p));
+    return dataset;
   })
   .superRefine((dataset, ctx) => {
     const fail = (message: string) => ctx.addIssue({ code: 'custom', message });
