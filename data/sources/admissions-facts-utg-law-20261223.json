@@ -1,0 +1,262 @@
+{
+  "datasetVersion": "official-admissions-utg-law-2026-12-23-v1",
+  "reviewedOn": "2026-12-23",
+  "institutions": [
+    {
+      "key": "utg",
+      "name": "University of the Gambia",
+      "provider": "ror",
+      "externalId": "038tkkk06",
+      "countryCode": "GM",
+      "officialDomains": ["utg.edu.gm"]
+    }
+  ],
+  "programs": [
+    {
+      "key": "utg_law",
+      "institutionKey": "utg",
+      "name": "Law (LL.B.)",
+      "field": "Law",
+      "level": "undergraduate",
+      "source": {
+        "url": "https://www.utg.edu.gm/schools-faculties/law/",
+        "title": "UTG · Faculty of Law · LL.B. entry requirements",
+        "checkedOn": "2026-12-23"
+      },
+      "sharedRequirementKeys": ["utg_ug26_close", "utg_ug26_fee", "utg_ug26_pin"]
+    }
+  ],
+  "profiles": [
+    {
+      "institutionKey": "utg",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Four-year LL.B. with or without honours. The May 2024 policy describes one annual intake in the first semester.",
+      "requirements": [
+        {
+          "key": "utg_law_school",
+          "label": "Regular entry · school results",
+          "details": "UTG’s May 2024 criteria require five GCE O-level or WASSCE credits or equivalent across at most two sittings. These must include English Language, English Literature and a science. Mathematics needs at least a pass under these criteria.",
+          "source": {
+            "url": "https://www.utg.edu.gm/utg-undergraduate-admission-criteria/",
+            "title": "UTG · Undergraduate admission criteria · Faculty of Law · May 2024",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "required"
+        },
+        {
+          "key": "utg_law_math",
+          "label": "Mathematics grade clarification",
+          "details": "The faculty mentions Mathematics both in the credit list and as a pass. Confirm with Law whether a pass alone is sufficient for the intended intake.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "unknown"
+        },
+        {
+          "key": "utg_law_exam",
+          "label": "Regular entry · faculty examination",
+          "details": "Regular applicants must sit the Law entrance exam. The faculty sets the cut-off and gives no fixed mark on this page.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "application",
+          "status": "required"
+        }
+      ],
+      "programKey": "utg_law"
+    },
+    {
+      "institutionKey": "utg",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "other",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Direct entry has two alternative routes. The school-result condition below belongs only to the A-level or diploma route.",
+      "requirements": [
+        {
+          "key": "utg_law_degree",
+          "label": "First degree route",
+          "details": "An English-taught first degree from UTG or another accredited institution recognised by UTG must carry a CGPA of at least 2.7 out of 4.3 or equivalent.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        },
+        {
+          "key": "utg_law_alevel",
+          "label": "A-level or diploma route",
+          "details": "UTG accepts a two- or three-year A-level programme with at least three subjects, or a diploma of that duration, from UTG or a recognised accredited institution. The minimum is 9 points, a Credit grade or equivalent. UTG gives no conversion to letter grades, IB or AP here.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        },
+        {
+          "key": "utg_law_prior",
+          "label": "Additional school results for A-level or diploma holders",
+          "details": "This route also requires at least three GCE O-level or WASSCE credits including English Language and a science, with at least a pass in Mathematics.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        },
+        {
+          "key": "utg_law_waive",
+          "label": "Direct entry · selection waiver",
+          "details": "Admission interviews and tests are waived on both direct entry routes.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "interview",
+          "status": "not_required"
+        },
+        {
+          "key": "utg_law_ger",
+          "label": "General education exemptions",
+          "details": "For degree holders UTG waives equivalent courses documented on the transcript. A-level and diploma entrants normally take general education courses but can seek exemption with evidence of prior completion.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        }
+      ],
+      "programKey": "utg_law"
+    },
+    {
+      "institutionKey": "utg",
+      "programId": null,
+      "academicYear": "unspecified",
+      "intakeTerm": "unspecified",
+      "entryType": "transfer",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "The May 2024 policy applies regular LL.B. entry conditions to both transfer routes. Check the regular-entry section for those conditions.",
+      "requirements": [
+        {
+          "key": "utg_law_internal",
+          "label": "Internal transfer",
+          "details": "Students moving from another UTG department, faculty or school need a CGPA of at least 2.7 in addition to regular entry. No denominator is given for this route.",
+          "source": {
+            "url": "https://www.utg.edu.gm/schools-faculties/law/",
+            "title": "UTG · Faculty of Law · LL.B. entry requirements",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        },
+        {
+          "key": "utg_law_external",
+          "label": "Transfer from another university",
+          "details": "External transfers must come from an accredited university recognised by UTG and hold at least 2.7 CGPA or equivalent. The May 2024 policy associates 2.7 with 60–63%. This band is not a maximum.",
+          "source": {
+            "url": "https://www.utg.edu.gm/utg-undergraduate-admission-criteria/",
+            "title": "UTG · Undergraduate admission criteria · Faculty of Law · May 2024",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        },
+        {
+          "key": "utg_law_papers",
+          "label": "External transfer documents",
+          "details": "Arrange for the previous university to send UTG an academic transcript and confirmation of good standing.",
+          "source": {
+            "url": "https://www.utg.edu.gm/utg-undergraduate-admission-criteria/",
+            "title": "UTG · Undergraduate admission criteria · Faculty of Law · May 2024",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "document",
+          "status": "conditional"
+        },
+        {
+          "key": "utg_law_residence",
+          "label": "External transfer · degree completion",
+          "details": "Complete at least years three and four in UTG Law. All core coursework must be completed at UTG or already covered at the previous institution. Prior completion may also support a general education exemption.",
+          "source": {
+            "url": "https://www.utg.edu.gm/utg-undergraduate-admission-criteria/",
+            "title": "UTG · Undergraduate admission criteria · Faculty of Law · May 2024",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "academic",
+          "status": "conditional"
+        }
+      ],
+      "programKey": "utg_law"
+    },
+    {
+      "institutionKey": "utg",
+      "programId": null,
+      "academicYear": "2026/2027",
+      "intakeTerm": "First semester",
+      "entryType": "first_year",
+      "level": "undergraduate",
+      "applicantType": "all",
+      "notes": "Closed first-semester undergraduate call. The notice lists the Faculty of Law and does not set new programme grades.",
+      "requirements": [
+        {
+          "key": "utg_ug26_close",
+          "label": "Application method and closing date",
+          "details": "For the first semester of 2026/2027, applicants had to complete the online application through the university website by 31 July 2026.",
+          "source": {
+            "url": "https://www.utg.edu.gm/call-for-applications-for-admission-1st-semester-2026-2027-academic-year/",
+            "title": "UTG · First semester 2026/2027 · undergraduate call",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "application",
+          "status": "required"
+        },
+        {
+          "key": "utg_ug26_fee",
+          "label": "Undergraduate application fees",
+          "details": "The call quoted D500 to apply plus D600 per result where verification was needed. Its D1,100 example covers one verified result.",
+          "source": {
+            "url": "https://www.utg.edu.gm/call-for-applications-for-admission-1st-semester-2026-2027-academic-year/",
+            "title": "UTG · First semester 2026/2027 · undergraduate call",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "financial",
+          "status": "required"
+        },
+        {
+          "key": "utg_ug26_pin",
+          "label": "Portal access and receipts",
+          "details": "The portal required a payment PIN. Applicants could present their bank receipt at Kanifing campus accounts about 48 hours after payment to collect it. UTG also asked for relevant university receipts to be uploaded.",
+          "source": {
+            "url": "https://www.utg.edu.gm/call-for-applications-for-admission-1st-semester-2026-2027-academic-year/",
+            "title": "UTG · First semester 2026/2027 · undergraduate call",
+            "checkedOn": "2026-12-23"
+          },
+          "category": "document",
+          "status": "required"
+        }
+      ]
+    }
+  ]
+}

@@ -2,15 +2,15 @@
     "database": {
         "countries": 225,
         "factCounts": {
-            "programs": 282998,
+            "programs": 282999,
             "deadlines": 1,
             "costSnapshots": 98718,
             "admissionCounts": 32941,
             "researchProfiles": 27018,
-            "admissionProfiles": 4873,
+            "admissionProfiles": 4877,
             "admissionTestScores": 4552,
             "enrollmentSnapshots": 86194,
-            "admissionRequirements": 28959,
+            "admissionRequirements": 28974,
             "financialAidSnapshots": 0,
             "qualificationRequirements": 1768
         },
@@ -196,7 +196,7 @@
             "institutionWidePolicies": 24,
             "institutionsWithReviewedIb": 66,
             "programsWithPublishedTotals": 987,
-            "undergraduateCatalogEntries": 197185
+            "undergraduateCatalogEntries": 197186
         },
         "coreCoverage": {
             "phone": 4078,
@@ -225,13 +225,13 @@
         "aliasedProfiles": 23827,
         "profileCoverage": {
             "costs": 3865,
-            "programs": 4199,
+            "programs": 4200,
             "research": 27018,
             "deadlines": 1,
-            "admissions": 1976,
+            "admissions": 1977,
             "enrollment": 4068,
             "financialAid": 0,
-            "noStructuredApplicationFacts": 23953
+            "noStructuredApplicationFacts": 23952
         },
         "sourcedProfiles": 28171,
         "identifierCounts": {
@@ -243,31 +243,31 @@
         },
         "institutionAliases": 52955,
         "reviewedAdmissionsCoverage": {
-            "facts": 6939,
-            "profiles": 1876,
-            "institutions": 126
+            "facts": 6954,
+            "profiles": 1880,
+            "institutions": 127
         }
     },
-    "generatedAt": "2026-12-23T04:47:31Z",
+    "generatedAt": "2026-12-23T05:15:09Z",
     "latestImport": {
         "status": "completed",
         "skipped": 0,
         "updated": 0,
-        "inserted": 32,
-        "provider": "official_ib",
+        "inserted": 15,
+        "provider": "official_admissions",
         "rejected": 0,
-        "processed": 32,
-        "startedAt": "2026-12-23T04:46:55.607955+00:00",
-        "updatedAt": "2026-12-23T04:46:55.68+00:00",
+        "processed": 15,
+        "startedAt": "2026-12-23T05:15:04.599951+00:00",
+        "updatedAt": "2026-12-23T05:15:04.599951+00:00",
         "checkpoint": {
-            "rowIndex": 32,
-            "sourceRows": 32,
-            "schemaVersion": 1,
-            "createdPrograms": 0
+            "profiles": 4,
+            "admissionFacts": 15,
+            "programsReused": 0,
+            "programsCreated": 1
         },
-        "finishedAt": "2026-12-23T04:46:55.68+00:00",
-        "artifactSha256": "8ca753ce32c8dd5ae489ed012ca5bdd453bd5e854bcf36cd17709da274d423ea",
-        "datasetVersion": "official-ib-bath-2027-engineering-2026-12-23-v1"
+        "finishedAt": "2026-12-23T05:15:04.63+00:00",
+        "artifactSha256": "f75ea6ab11a20dd91702e93d9387c86c372cfada824ae82cf80dd47d8742d823",
+        "datasetVersion": "official-admissions-utg-law-2026-12-23-v1"
     },
     "schemaVersion": 2
 }

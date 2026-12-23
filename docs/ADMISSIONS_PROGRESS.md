@@ -1,5 +1,14 @@
 # Admissions checkpoint — 2026-12-23
 
+## University of the Gambia · Law (LL.B.)
+
+1. Matched ROR 038tkkk06 to the university in The Gambia. It had no programmes or admissions profiles. The live counts and reviewed records matched the previous Bath checkpoint.
+2. Compared the [Faculty of Law](https://www.utg.edu.gm/schools-faculties/law/) with the [May 2024 criteria](https://www.utg.edu.gm/utg-undergraduate-admission-criteria/). The latter specifies a Mathematics pass. The faculty wording also mentions a credit, so the profile flags this for confirmation.
+3. Separated regular entry, the two direct routes and both transfer paths. Kept the nine-point or Credit condition on its own scale. No IB or AP conversions were published. The [closed 2026/2027 call](https://www.utg.edu.gm/call-for-applications-for-admission-1st-semester-2026-2027-academic-year/) supplies three shared application rules.
+4. Validated the [dataset](../data/sources/admissions-facts-utg-law-20261223.json) and restored a verified backup in isolation. Preview and live import each added one programme and 15 rules. Repeating the import added nothing. All prior reviewed rules and IB records were preserved.
+5. Verified every rule through the live Law search and WebKit. Tested year, applicant and transfer filters, including separation of the 2026 historical and 2027 revised RCSI Medicine points. The post-import archive and data checks passed.
+6. The database now holds 28,171 institutions, 282,999 programmes, 28,974 requirements including 6,954 reviewed official rules, and 1,768 reviewed IB records. Next compare the [Bath Chemical Engineering BEng](https://www.bath.ac.uk/courses/undergraduate-2027/chemical-engineering/beng-chemical-engineering/) with the other September 2027 routes, then revisit Gambian health programmes.
+
 ## University of Bath · September 2027 engineering
 
 1. Matched the previous Papua New Guinea checkpoint with the live database and GitHub revision. Bath listed 89 programmes, including the four Mechanical Engineering awards T120–T123. There were no entries for the other 16 courses in the [department directory](https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/).
